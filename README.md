@@ -17,6 +17,10 @@ Can a 1.5B mathematical language model sustain learning when the training design
 
 Each cell gives the mean confirmed accuracy and sample SD in percentage points over three independently trained seeds. ShadowAudit excludes the policy selection panel. The [endpoint counts](results/internal/endpoint_scores.csv), [attainment costs](results/internal/first_attainment.csv) and [external scores](results/external/benchmark_scores_all.csv) preserve denominators, scope and unresolved decisions.
 
+### Cross-domain retention at R14
+
+Across three seeds, HellaSwag accuracy stayed within 0.25 percentage points of Base on average for both lineages. ARC-Challenge fell by 3.04 pp for Text and 4.69 pp for Online TIR. All six checkpoints scored below the matched A100 Base on ARC-Challenge. WikiText-103 perplexity rose by 3.98% and 4.31%, respectively. [Non-math benchmarks and seed-level results](results/retention/README.md)
+
 ### Install and reproduce the figures
 
 Use Python 3.11 and the CPU requirements for local analysis. The figure renderer itself only needs Matplotlib and the standard library. The training and inference environments have separate CUDA dependencies and hardware checks. See the [environment guide](docs/environment.md).

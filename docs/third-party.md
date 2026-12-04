@@ -7,7 +7,7 @@
 | Qwen Base, official Instruct and external baselines | The registries identify upstream repositories, revisions, weight shards and tokenizers. Obtain each model under its own terms. Dataset and code rights are separate. |
 | ToRL | A local, authorized author checkout is required. The loader validates the two source digests and parser digest before using the published template/parser. |
 | Python libraries, Docker base image and binary wheels | Referenced by package version, wheel hash or image digest. Install from the original distributors. The operator supplies the GPU wheelhouse and the CPU image wheelhouse. |
-| Project verifier, training code and executor | Local source mappings and original hashes are available in the provenance register. The owners must approve the project's code license and attribution before publication. |
+| Project verifier, training code and executor | Project implementation. See [licensing status](../LICENSE_PENDING.md) for the terms of the current candidate. |
 | Final semantic review | The exact shared scoring instructions, generation settings and offline decision reader are provided. Judge payloads and decision files are held separately. |
 
 The metadata registry records the license statement visible in the source audit. It is not a rights clearance for every underlying exam or model. The release candidate contains no original benchmark question or model checkpoint bundle. [NuminaMath upstream](https://huggingface.co/datasets/AI-MO/NuminaMath-1.5) · [Qwen Base upstream](https://huggingface.co/Qwen/Qwen2.5-Math-1.5B) · [Dataset and version registry](../configs/datasets.json)

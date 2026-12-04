@@ -77,6 +77,38 @@ def render(out):
     ax.set(xticks=range(len(data)),xticklabels=[r["configuration"] for r in data],ylabel="Confirmed accuracy (%)")
     finish(fig,"r14_matrix")
 
+    paired_retention = {(r["comparison"], r["benchmark"]): r
+                        for r in table("retention/family_paired.csv")}
+    ppl = {r["family"]: r for r in table("retention/three_seed.csv")
+           if r["metric"] == "ppl"}
+    tasks = (("mmlu", "MMLU Non-Math"), ("hellaswag", "HellaSwag"),
+             ("arc", "ARC-Challenge"), ("piqa", "PIQA"), ("mbpp", "MBPP"))
+    fig, (acc_ax, ppl_ax) = plt.subplots(1, 2, figsize=(9, 3.6),
+                                         gridspec_kw={"width_ratios": [1.7, 1]})
+    for i, (family, label, color) in enumerate((("Text", "Text", "#2369a4"),
+                                                ("TIR", "Online TIR", "#b45521"))):
+        offset = (i - 0.5) * 0.28
+        for j, (task, _) in enumerate(tasks):
+            row = paired_retention[family, task]
+            estimate = float(row["mean_delta_pp"])
+            bounds = [[estimate - float(row["item_ci95_low_pp"])],
+                      [float(row["item_ci95_high_pp"]) - estimate]]
+            acc_ax.errorbar(estimate, j + offset, xerr=bounds, fmt="o", color=color,
+                            capsize=2, label=label if j == 0 else None)
+        for seed in (1, 2, 3):
+            ppl_ax.scatter(i + (seed - 2) * 0.09, float(ppl[family][f"seed{seed}"]),
+                           color=color, s=25)
+    acc_ax.axvline(0, color="0.6", linewidth=1)
+    acc_ax.set(yticks=range(len(tasks)), yticklabels=[label for _, label in tasks],
+               xlabel="Change from Base (pp), paired 95% CI", title="Accuracy at R14")
+    acc_ax.invert_yaxis()
+    acc_ax.legend(fontsize=8)
+    ppl_ax.axhline(float(ppl["Text"]["base"]), linestyle="--", color="0.4", label="Base")
+    ppl_ax.legend(fontsize=8)
+    ppl_ax.set(xticks=[0, 1], xticklabels=["Text", "Online TIR"], xlim=(-0.5, 1.5),
+               ylabel="Perplexity (lower is better)", title="WikiText-103 by seed")
+    finish(fig, "retention")
+
 
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
