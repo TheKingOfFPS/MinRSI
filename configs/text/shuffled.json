@@ -1,0 +1,101 @@
+{
+  "algorithm": {
+    "name": "Dr. GRPO",
+    "advantage": "reward minus mean in a complete eight-response group",
+    "denominator": "3000 times completion count in complete reliable groups of the optimizer batch",
+    "importance_ratio": "per token, current versus vLLM behavior",
+    "clip_epsilon": 0.2,
+    "kl_coefficient": 0,
+    "inner_iterations": 1,
+    "partial_group_policy": "retry scorer faults then isolate full group",
+    "homogeneous_batch": "preserve realized group and optimizer state"
+  },
+  "optimizer": {
+    "name": "AdamW",
+    "learning_rate": 1e-05,
+    "schedule": "constant",
+    "betas": [
+      0.9,
+      0.95
+    ],
+    "weight_decay": 0,
+    "clip_grad_norm": 1,
+    "families_per_optimizer_batch": 16,
+    "rollouts_per_optimizer_batch": 128,
+    "planned_steps_per_generation": 125,
+    "completion_micro_batch": 1
+  },
+  "lora": {
+    "rank": 32,
+    "alpha": 64,
+    "dropout": 0,
+    "targets": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "trainable_dtype": "float32 as PEFT default",
+    "frozen_model_dtype": "bfloat16"
+  },
+  "training_sampling": {
+    "group_size": 8,
+    "temperature": 1,
+    "top_p": 1,
+    "max_completion": 3000,
+    "context": 4096,
+    "engine": "vLLM native adapter reload with explicit remove_lora and unique numeric ID",
+    "max_num_seqs": 128,
+    "max_concurrent_sequences": 128,
+    "max_num_batched_tokens": 16384,
+    "kv_bytes": 12884901888,
+    "kv_gib": 12,
+    "cuda_graph": "ON (FULL_AND_PIECEWISE, enforce_eager=False)",
+    "flashinfer_sampler": "OFF (VLLM_USE_FLASHINFER_SAMPLER=0)",
+    "prefix_cache": "OFF (enable_prefix_caching=False)"
+  },
+  "seed": 20261124,
+  "generations": 5,
+  "profile": "shuffled",
+  "root_model": "45780d3215346bd311f93166b54a4a0507bf0dd8396cb1e60f35768ff4f7af9c",
+  "formal_source_sha256": "24e19b4a75dca299f217893a21d844f1f8e2046ebbd69dd760955b932b7d92c3",
+  "frozen_sha256": "520bdb7689f0293f6e6c90b2091bdf383e7c881086f4b8f99d4a3b9ff6feba13",
+  "inputs": {
+    "SCORING_QUARANTINE.json": "d83fe15a6e462ce4f5457302fac05ddec555203b63e1391754eb4aeca62edc69",
+    "audit_gold.jsonl.gz": "781c33f657635784dc877fa4f97ca8a02a09c4ceeeff80ce1da98638c788a421",
+    "audit_mapping.jsonl.gz": "7a9da9635b0620e2947411b700f1565ac5a9e605d7d3008298a2423e2a2ea28f",
+    "audit_prompts.jsonl.gz": "1049260dc6294ade9f9858e3a4da72227ad326f112291fdbbdf02324ff21d73e",
+    "audit_quarantine.jsonl.gz": "ad72695904165eb16c72b633289de3a7d038ad90939dc1ed900a4bf09586f149",
+    "near_neighbors.jsonl.gz": "4e8e4bae48eeef74cf7f8e3af83b3ff3971ad734f50b918913bc8e7747c46a53",
+    "passk.json": "fff9e3b0e525abef24f880fe647d4a98adf526e6b45ed5d86f78888482151129",
+    "prior_state.json": "67c1417e8fd8d89dc83037262d3c2dda82dd09895db912a0d84956664daad4dc",
+    "r1_course.json": "b225a501b31132a41a026f37dfa00cd860c696c357bcf354f04c72e34077db12",
+    "review_provenance.json": "2d9b3407d4784f1c32f46252f98a709bfeba78df9116a3a56a46c64d671f3a34",
+    "train_gold.jsonl.gz": "9c84e458cfeee5454204817040354c5927e4be8a84fb3dd058f97eea93a0c514",
+    "train_prompts.jsonl.gz": "2fedfbbd475c1f5f2d07c648f4223404061c732b52d1db6c8fb76184d71032bf",
+    "historical_course.json": "7717ddf5f9f5b56a6f986e4090623c1ce5c48b92fb14e8d265b7acd85e5519a2"
+  },
+  "runtime_sha256": "7515531347c8508413a1ff031e960b299b4c5a1aa9bf4c2082c2668a36692fab",
+  "r0": {
+    "summary.json": "7816953264fb651617a06fe3a7c2fe49db21769dfafc7c2d70e0548f76b82f07",
+    "scored.jsonl.gz": "4a22eaf1b263114013a8fccb24694d14e5d7628074f6ee084225480368a53492"
+  },
+  "course": {
+    "boundary": 0,
+    "global": 2000,
+    "challenge": 0,
+    "ratio": "0/100/0",
+    "seed": 20261124,
+    "ordering": "Exact recorded Uniform R1-R5 family positions (625 ordered batches)",
+    "reuse_rule": "unique within generation; allowed across generations"
+  },
+  "reward_assignment": {
+    "schema": "uniform-within-group/v1",
+    "mode": "within_group_shuffle",
+    "shuffle_seed": 20261130
+  },
+  "protocol_sha256": "796f172534e29e030a24aeea2e4d4fb54a80bedc1e04d8874e7abcacc8eabfc1"
+}

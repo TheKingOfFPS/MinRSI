@@ -1,0 +1,9 @@
+mask,unique_greedy,contest_questions
+Full,14810,130
+RL-Clean-R15,12361,129
+Strict-Clean-R15,7341,70
+Known-overlap-8631,8631,
+Exposure-common-RL,11272,97
+Exposure-common-Strict,7103,53
+ToRL-common-RL,9569,62
+ToRL-common-Strict,6574,27

@@ -1,0 +1,16 @@
+metric,R16,R17,R16_den,R17_den,R16_rate,R17_rate,delta_count_or_value,delta_rate_pp,unit,scope
+sharedcall,3460,3238,4582,4582,0.7551287647315583,0.706678306416412,-222,-4.845045831514627,count,both called; confirmed correct
+scalar,1456,1415,1485,1485,0.9804713804713805,0.9528619528619529,-41,-2.760942760942764,count,both received final exact scalar equal to integer gold; subsequent correct submission
+visible_error,72,58,110,110,0.6545454545454545,0.5272727272727272,-14,-12.727272727272732,count,both saw runtime error; changed code subsequently executed successfully
+terminal_literal,1991,1874,2325,2325,0.8563440860215054,0.8060215053763441,-117,-5.032258064516126,count,both submitted terminal integer; independent literal equality
+on_correct,3865.0,3581.0,5292,5292,0.7303476946334089,0.676681783824641,-284.0,-5.366591080876793,count,unique internal questions
+off_correct,3419.0,3115.0,5292,5292,0.6460695389266817,0.5886243386243386,-304.0,-5.7445200302343125,count,unique internal questions
+call_trajectories,4720.0,5025.0,5292,5292,0.891912320483749,0.949546485260771,305.0,5.763416477702199,count,unique internal questions
+successful_executions,4827.0,5130.0,5169,5660,0.9338363319791062,0.9063604240282686,303.0,-2.7475907950837652,count,unique internal questions
+runtime_error_events,302.0,479.0,,,,,177.0,,count,unique internal questions
+recovered_after_visible_error,157.0,220.0,255,393,0.615686274509804,0.5597964376590331,63.0,-5.588983685077087,count,unique internal questions
+length_budget_stops,99.0,137.0,5292,5292,0.01870748299319728,0.025888133030990173,38.0,0.7180650037792894,count,unique internal questions
+repeat_identical_code,46.0,36.0,5292,5292,0.008692365835222978,0.006802721088435374,-10.0,-0.18896447467876043,count,unique internal questions
+on_mean_action_length,767.88529856387,832.3032879818594,,,,,64.41798941798936,,tokens,unique internal questions
+action_length_median,612.0,649.0,,,,,37.0,,tokens,unique internal questions
+precall_action_mean,578.4290254237288,615.3685572139303,,,,,36.9395317902015,,tokens,unique internal questions

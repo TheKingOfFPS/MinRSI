@@ -1,0 +1,11 @@
+{
+  "repo": "AI-MO/NuminaMath-1.5",
+  "repo_type": "dataset",
+  "license": "Apache-2.0 (dataset card)",
+  "files": {
+    "README.md": "1717dbede31e237381ffe02835c8614be7153fd8c9d316fd543e730c594a532f",
+    "data/train-00000-of-00003.parquet": "1e37cedcc5104c0d5a9afbf8b26328a59d7005cd37c2bd08352419f5f0e03214",
+    "data/train-00001-of-00003.parquet": "bc48fdddc1ab4e559727ad4f1f03b0263785c1c16b7964fb885fba07e18d6a39",
+    "data/train-00002-of-00003.parquet": "951aa899fe2a1b64f5b40c6636372d35b9db4f0b9c922e874d4bf357db64da66"
+  }
+}

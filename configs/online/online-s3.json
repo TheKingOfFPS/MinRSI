@@ -1,0 +1,15 @@
+{
+  "profile": "online-s3",
+  "release": "595de0a92f435b51e7126300ff9919f2b26e813b05f2a11f0d9464c580a3ef4f",
+  "release_manifest_sha256": "78d18ed1956ad0f803ada0b3325175df2a18923f1e6770e8ba7a3317465ce233",
+  "historical_r5_manifest": "6201fcada6503c5e73ae50510b4407536b9780e55e5430d22b74daa936209c71",
+  "first_step": 626,
+  "last_generation": 15,
+  "pool": {
+    "slots": 16,
+    "active": 8,
+    "spares": 2
+  },
+  "historical_image": "sha256:26eaedfaf6c5360ab4db5dad6d7cd971d2a4698548fdb568d067ead8a7cb0513",
+  "r6_schedule_sha256": "2c343f11c3f60bda628ae776ceff72b084148f4f28ec07be8907610b24251248"
+}

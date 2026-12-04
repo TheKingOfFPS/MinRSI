@@ -1,0 +1,25 @@
+{
+  "revision": "e7b4834ca8818c4b400124a6ed2ce2c51b73a423",
+  "model_files": {
+    ".gitattributes": "34448b82c17d60fec9b65b1f093c115ddbaadc04beb1b0140b6bfed2e012a930",
+    "added_tokens.json": "58b54bbe36fc752f79a24a271ef66a0a0830054b4dfad94bde757d851968060b",
+    "config.json": "b6929e37ac8bbed808547500f1a447d85a85d84d6b77e96f8a32cabc4894c384",
+    "generation_config.json": "83229c48a9a4717ddeac7c9a24e1ee35321739bfa4b2a7e91909fbf4f5a1dbfc",
+    "merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+    "model.safetensors": "0499221edade08736d09a3deb02913b32d5b6ac81ac05c2ad2cd24a0a94adaab",
+    "special_tokens_map.json": "6676f091c8bc4d1b50146427cfde92073402866b87b6e39223227931b70083e9",
+    "tokenizer.json": "9c5ae00e602b8860cbd784ba82a8aa14e8feecec692e7076590d014d7b7fdafa",
+    "tokenizer_config.json": "6c90413caefc621f6fcfb8d9e5ce8ba9c949f5b65bcf8a4808f994fb9c51cf91",
+    "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+  },
+  "author_git": "1db091d9cbd37df493d7bd836fc3cc4c6f0c9a7e",
+  "template_source_sha256": "e6d8be18dd65ada413536e00a8717385a2c201ff3e02d0e017e55b7525b4e129",
+  "tool_source_sha256": "c68412d64de888ce67552836ddfc5d3aa8e9be42ad571b4507722ee3d75c9d5d",
+  "extract_program_sha256": "e1538371a5f167e0fbdf60c878c027c493e58fbf25d53b61ebbff7cb4b3b53ca",
+  "budget_exceptions": {
+    "math:001565": 2995,
+    "math:003249": 2714,
+    "olympiadbench:000335": 2808,
+    "olympiadbench:000336": 2797
+  }
+}

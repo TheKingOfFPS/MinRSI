@@ -1,0 +1,52 @@
+{
+  "seed": 20261031,
+  "normalization": "NFKC; preserve case, numbers, operators and constraints; canonicalize whitespace and display-only LaTeX",
+  "minhash": {
+    "permutations": 128,
+    "bands": 16,
+    "rows_per_band": 8,
+    "shingle_n": 5,
+    "candidate_jaccard": 0.8,
+    "seed": 20261031
+  },
+  "inverted": {
+    "long_ngrams": [
+      10,
+      13
+    ],
+    "short_ngram": 3,
+    "short_token_limit": 40,
+    "max_document_frequency": 32,
+    "min_shared_long": 2,
+    "min_shared_short": 2,
+    "lsh_bucket_limit": 64,
+    "internal_anchor_count_per_n": 32,
+    "protected_index_all_ngrams": true
+  },
+  "review": {
+    "lcs_coverage": 0.6,
+    "jaccard": 0.8,
+    "max_lcs_tokens": 6000,
+    "short_jaccard": 0.5
+  },
+  "confirm": {
+    "normalized_exact": true,
+    "validated_platform_id": true,
+    "alpha_exact_requires_same_tests": true,
+    "fuzzy_alone": false
+  },
+  "math": {
+    "flags_required": "Yes",
+    "max_answer_characters": 160,
+    "max_question_characters": 16000,
+    "proofs_eligible": false,
+    "mcq_labels": "ABCDE",
+    "synthetic_requires_explicit_gold_in_final_box": true,
+    "unknown_difficulty": "unknown",
+    "length_proxy_tokens": [
+      64,
+      160
+    ]
+  },
+  "workers": 8
+}

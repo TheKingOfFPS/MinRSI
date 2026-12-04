@@ -1,0 +1,15 @@
+{
+  "profile": "online-s1-r6",
+  "release": "dcd09214cfcbe28f3dc0ef2d75e3379e6c0d0f4a",
+  "release_manifest_sha256": "f28b5272945729d1d9c003419eeed94f12aca28cdd350fbe5b793a5203a75d76",
+  "historical_r5_manifest": "4e5b3730c021ff1c8c1f6bb6c7255e071282461f1f6f788f3e959fbf400dafa8",
+  "first_step": 626,
+  "last_generation": 6,
+  "pool": {
+    "slots": 4,
+    "active": 4,
+    "spares": 0
+  },
+  "historical_image": "sha256:05fb93f1ae354e81348184b1b886adb101e2350620a4fac351b7a3c5860b38ba",
+  "r6_schedule_sha256": "65dab0ec35ff1a6f192c289d7199581830cdaf8c131ac01388fccfe859965cdd"
+}

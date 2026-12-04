@@ -1,0 +1,13 @@
+{
+  "version": "rsi-dr-grpo-m0-entropy-v1",
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "max_completion": 3000,
+  "panel_size": 128,
+  "draws": 8,
+  "shared_seed": 20261124,
+  "saturation_action": "observation_only",
+  "formal_frozen_sha256": "516972a967690cdc0ed7bd033209644a50142f092210bb729cd97b2440455cd1",
+  "panel_sha256": "85949a7e604091194057074fd755b6621081bde10419f23af0f69f58831d0b16",
+  "neon_entropy_sha256": "97286443ca919a0c62864a888ae9364e7e7652badf82b20100791b0edb9d1d4d"
+}

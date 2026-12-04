@@ -1,0 +1,157 @@
+{
+  "training": {
+    "r": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "lr": 5e-05,
+    "weight_decay": 0.0,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "warmup_steps": 2,
+    "optimizer_calls": 63,
+    "batch": 32,
+    "microbatch": 2,
+    "rows": 2000,
+    "epochs": 1,
+    "max_sequence_tokens": 4096,
+    "padding": "dynamic right padding within microbatch",
+    "supervised_token_cap": null,
+    "scheduler": "linear with warmup",
+    "mask": "Only complete target plus EOS. Right padding and prompt masked. No truncation.",
+    "lineage": "Fresh identical zero-B adapter and optimizer per action. BF16 parent weights from previous winner. FP32 merge then BF16 export."
+  },
+  "packages": {
+    "torch": "2.13.0+cu126",
+    "vllm": "0.32.0",
+    "transformers": "5.19.0",
+    "peft": "0.21.2",
+    "safetensors": "0.8.0",
+    "numpy": "2.3.5",
+    "math-verify": "0.9.0"
+  },
+  "engine": {
+    "dtype": "bfloat16",
+    "tensor_parallel_size": 1,
+    "max_model_len": 4096,
+    "max_num_seqs": 32,
+    "gpu_memory_utilization": 0.65,
+    "enforce_eager": false,
+    "enable_prefix_caching": false,
+    "generation_config": "vllm",
+    "seed": 20261030,
+    "enable_lora": false,
+    "kv_cache_memory_bytes": 4294967296,
+    "max_num_batched_tokens": 8192
+  },
+  "actions": {
+    "self_uniform": "2000 fresh SELF families with at least one of two draws correct",
+    "self_boundary": "2000 fresh families with exactly one of two scored draws correct and that draw eligible",
+    "ref_failure": "2000 fresh families with zero of two scored draws correct and eligible original REF",
+    "mixed_replay": "M1: 1000 SELF + 1000 failed REF. M2+: 1000 SELF + 500 failed REF + 500 prior winner replay"
+  },
+  "stop": "Skip actions with insufficient fixed quotas. Stop if no action is available, or on a serious integrity failure. No early stop for low scores.",
+  "action_order_and_ties": [
+    "self_uniform",
+    "self_boundary",
+    "ref_failure",
+    "mixed_replay"
+  ],
+  "decision": "Train every available action. Highest integer correct count on Policy481 wins even if gain <=0. Ties use fixed action order. Audit only after immutable selection.",
+  "base_weight_sha256": {
+    "model.safetensors": "f7aa8d665ab44d3b461bed742fe93cdcedc15d2e31e50dc372c126e6f720857b"
+  },
+  "prompt": "Question: {problem}\nAnswer:",
+  "sampled_generation": {
+    "n": 1,
+    "temperature": 0.7,
+    "top_p": 0.95,
+    "top_k": -1,
+    "min_p": 0,
+    "presence_penalty": 0,
+    "frequency_penalty": 0,
+    "repetition_penalty": 1.0,
+    "seed": 20261030,
+    "max_tokens": 2048,
+    "min_tokens": 0,
+    "stop": [
+      "</s>",
+      "<|im_end|>",
+      "<|endoftext|>",
+      "\n\nQuestion:"
+    ],
+    "ignore_eos": false,
+    "detokenize": true,
+    "skip_special_tokens": true,
+    "spaces_between_special_tokens": true,
+    "include_stop_str_in_output": false,
+    "logprobs": null,
+    "prompt_logprobs": null,
+    "logit_bias": null,
+    "allowed_token_ids": null,
+    "bad_words": null,
+    "structured_outputs": null,
+    "extra_args": null,
+    "stop_token_ids": [
+      151643,
+      151645
+    ]
+  },
+  "greedy_generation": {
+    "n": 1,
+    "temperature": 0,
+    "top_p": 1,
+    "top_k": -1,
+    "min_p": 0,
+    "presence_penalty": 0,
+    "frequency_penalty": 0,
+    "repetition_penalty": 1.0,
+    "seed": 20261030,
+    "max_tokens": 2048,
+    "min_tokens": 0,
+    "stop": [
+      "</s>",
+      "<|im_end|>",
+      "<|endoftext|>",
+      "\n\nQuestion:"
+    ],
+    "ignore_eos": false,
+    "detokenize": true,
+    "skip_special_tokens": true,
+    "spaces_between_special_tokens": true,
+    "include_stop_str_in_output": false,
+    "logprobs": null,
+    "prompt_logprobs": null,
+    "logit_bias": null,
+    "allowed_token_ids": null,
+    "bad_words": null,
+    "structured_outputs": null,
+    "extra_args": null,
+    "stop_token_ids": [
+      151643,
+      151645
+    ]
+  },
+  "eos_token_ids": [
+    151643,
+    151645
+  ],
+  "fresh_families_per_generation": 12000,
+  "fresh_draws_per_family": 2,
+  "seeds": [
+    20261106,
+    1729043957,
+    1924270601
+  ]
+}

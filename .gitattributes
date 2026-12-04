@@ -1,0 +1,2 @@
+# Preserve checksum-bound bytes across operating systems.
+* -text

@@ -1,0 +1,198 @@
+lineage,generation,definition,protocol,raw_status,token_count,questions,rollouts
+Text-s1,0,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",local_token_arrays_verified,700804,128,1024
+Text-s1,1,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",local_token_arrays_verified,707288,128,1024
+Text-s1,2,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",local_token_arrays_verified,676804,128,1024
+Text-s1,3,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",local_token_arrays_verified,696889,128,1024
+Text-s1,4,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",local_token_arrays_verified,689468,128,1024
+Text-s1,5,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",local_token_arrays_verified,685502,128,1024
+Text-s1,6,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",local_token_arrays_verified,667025,128,1024
+Text-s1,7,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",local_token_arrays_verified,660472,128,1024
+Text-s1,8,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",local_token_arrays_verified,674684,128,1024
+Text-s1,9,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",local_token_arrays_verified,631282,128,1024
+Text-s1,10,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",local_token_arrays_verified,647223,128,1024
+Text-s1,11,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",local_token_arrays_verified,643651,128,1024
+Text-s1,12,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",FSAS_token_arrays_verified,626263,128,1024
+Text-s1,13,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",local_token_arrays_verified,641178,128,1024
+Text-s1,14,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",local_token_arrays_verified,641263,128,1024
+Text-s1,15,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",local_token_arrays_verified,654042,128,1024
+Text-s2,0,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",FSAS_token_arrays_verified,700804,128,1024
+Text-s2,1,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",FSAS_token_arrays_verified,685822,128,1024
+Text-s2,2,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",FSAS_token_arrays_verified,692614,128,1024
+Text-s2,3,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",FSAS_token_arrays_verified,688145,128,1024
+Text-s2,4,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",FSAS_token_arrays_verified,684858,128,1024
+Text-s2,5,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",FSAS_token_arrays_verified,689167,128,1024
+Text-s2,6,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",FSAS_token_arrays_verified,672098,128,1024
+Text-s2,7,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",FSAS_token_arrays_verified,672943,128,1024
+Text-s2,8,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",FSAS_token_arrays_verified,641142,128,1024
+Text-s2,9,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",FSAS_token_arrays_verified,659591,128,1024
+Text-s2,10,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",FSAS_token_arrays_verified,641282,128,1024
+Text-s2,11,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",FSAS_token_arrays_verified,644268,128,1024
+Text-s2,12,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",FSAS_token_arrays_verified,650348,128,1024
+Text-s2,13,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",FSAS_token_arrays_verified,632707,128,1024
+Text-s2,14,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",FSAS_token_arrays_verified,645275,128,1024
+Text-s2,15,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",FSAS_token_arrays_verified,665384,128,1024
+Uniform-shuffle,0,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",local_token_arrays_verified,700804,128,1024
+Uniform-shuffle,1,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",local_token_arrays_verified,715155,128,1024
+Uniform-shuffle,2,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",local_token_arrays_verified,723887,128,1024
+Uniform-shuffle,3,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",local_token_arrays_verified,758684,128,1024
+Uniform-shuffle,4,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",local_token_arrays_verified,697176,128,1024
+Uniform-shuffle,5,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",local_token_arrays_verified,700994,128,1024
+M22-Text-RSI,0,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",FSAS_token_arrays_verified,613061,128,1024
+M22-Text-RSI,1,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",FSAS_token_arrays_verified,616482,128,1024
+M22-Text-RSI,2,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",FSAS_token_arrays_verified,628703,128,1024
+M22-Text-RSI,3,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",FSAS_token_arrays_verified,674979,128,1024
+TIR-s1-Off,7,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",local_token_arrays_verified,665761,128,1024
+TIR-s1-On,7,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",local_token_arrays_verified,653938,128,1024
+TIR-s1-Off,8,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",FSAS_token_arrays_verified,648840,128,1024
+TIR-s1-On,8,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",FSAS_token_arrays_verified,648265,128,1024
+TIR-s1-Off,9,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",FSAS_token_arrays_verified,635517,128,1024
+TIR-s1-On,9,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",FSAS_token_arrays_verified,652309,128,1024
+TIR-s1-Off,10,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",FSAS_token_arrays_verified,635853,128,1024
+TIR-s1-On,10,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",FSAS_token_arrays_verified,630306,128,1024
+TIR-s1-Off,11,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",FSAS_token_arrays_verified,632142,128,1024
+TIR-s1-On,11,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",FSAS_token_arrays_verified,640846,128,1024
+TIR-s1-Off,12,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",FSAS_token_arrays_verified,643307,128,1024
+TIR-s1-On,12,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",FSAS_token_arrays_verified,649221,128,1024
+TIR-s1-Off,13,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",FSAS_token_arrays_verified,628942,128,1024
+TIR-s1-On,13,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",FSAS_token_arrays_verified,625671,128,1024
+TIR-s1-Off,14,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",FSAS_token_arrays_verified,643356,128,1024
+TIR-s1-On,14,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",FSAS_token_arrays_verified,658307,128,1024
+TIR-s1-Off,15,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",FSAS_token_arrays_verified,642391,128,1024
+TIR-s1-On,15,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",FSAS_token_arrays_verified,646822,128,1024
+TIR-s1-Off,16,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",FSAS_token_arrays_verified,667078,128,1024
+TIR-s1-On,16,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",FSAS_token_arrays_verified,685234,128,1024
+TIR-s1-Off,17,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",FSAS_token_arrays_verified,765939,128,1024
+TIR-s1-On,17,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",FSAS_token_arrays_verified,783770,128,1024
+TIR-s1-Off,6,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",local_token_arrays_verified,664525,128,1024
+TIR-s1-On,6,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",local_token_arrays_verified,673096,128,1024
+TIR-s2-Off,6,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",local_token_arrays_verified,673219,128,1024
+TIR-s2-On,6,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",local_token_arrays_verified,656778,128,1024
+TIR-s2-Off,7,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",local_token_arrays_verified,655668,128,1024
+TIR-s2-On,7,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",local_token_arrays_verified,650185,128,1024
+TIR-s2-Off,8,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",local_token_arrays_verified,646102,128,1024
+TIR-s2-On,8,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",local_token_arrays_verified,642498,128,1024
+TIR-s2-Off,9,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",local_token_arrays_verified,660404,128,1024
+TIR-s2-On,9,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",local_token_arrays_verified,672760,128,1024
+TIR-s2-Off,10,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",local_token_arrays_verified,650104,128,1024
+TIR-s2-On,10,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",local_token_arrays_verified,674584,128,1024
+TIR-s2-Off,11,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",local_token_arrays_verified,629218,128,1024
+TIR-s2-On,11,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",local_token_arrays_verified,656314,128,1024
+TIR-s2-Off,12,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",local_token_arrays_verified,649687,128,1024
+TIR-s2-On,12,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",local_token_arrays_verified,669788,128,1024
+TIR-s2-Off,13,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",local_token_arrays_verified,657581,128,1024
+TIR-s2-On,13,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",local_token_arrays_verified,676535,128,1024
+TIR-s2-Off,14,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",local_token_arrays_verified,652928,128,1024
+TIR-s2-On,14,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",local_token_arrays_verified,655129,128,1024
+TIR-s2-Off,15,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",local_token_arrays_verified,685874,128,1024
+TIR-s2-On,15,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",local_token_arrays_verified,695346,128,1024
+TIR-s3-Off,6,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",local_token_arrays_verified,669969,128,1024
+TIR-s3-On,6,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",local_token_arrays_verified,661288,128,1024
+TIR-s3-Off,7,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",local_token_arrays_verified,651649,128,1024
+TIR-s3-On,7,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",local_token_arrays_verified,660623,128,1024
+TIR-s3-Off,8,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",local_token_arrays_verified,652571,128,1024
+TIR-s3-On,8,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",local_token_arrays_verified,672745,128,1024
+TIR-s3-Off,9,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",local_token_arrays_verified,649025,128,1024
+TIR-s3-On,9,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",local_token_arrays_verified,654455,128,1024
+TIR-s3-Off,10,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",local_token_arrays_verified,632546,128,1024
+TIR-s3-On,10,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",local_token_arrays_verified,675487,128,1024
+TIR-s3-Off,11,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",local_token_arrays_verified,630270,128,1024
+TIR-s3-On,11,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",local_token_arrays_verified,649002,128,1024
+TIR-s3-Off,12,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",local_token_arrays_verified,637743,128,1024
+TIR-s3-On,12,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",local_token_arrays_verified,649436,128,1024
+TIR-s3-Off,13,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",local_token_arrays_verified,621628,128,1024
+TIR-s3-On,13,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",local_token_arrays_verified,638887,128,1024
+TIR-s3-Off,14,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",local_token_arrays_verified,635398,128,1024
+TIR-s3-On,14,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",local_token_arrays_verified,648442,128,1024
+TIR-s3-Off,15,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",local_token_arrays_verified,647113,128,1024
+TIR-s3-On,15,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model action positions only",local_token_arrays_verified,668347,128,1024
+Text-s1-zero-TIR,0,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model actions only",local_token_arrays_verified,725152,128,1024
+Text-s1-zero-TIR,5,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model actions only",local_token_arrays_verified,685662,128,1024
+Text-s1-zero-TIR,10,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model actions only",local_token_arrays_verified,651325,128,1024
+Text-s1-zero-TIR,14,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model actions only",local_token_arrays_verified,640637,128,1024
+Text-s1-zero-TIR,15,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model actions only",local_token_arrays_verified,651163,128,1024
+Official Instruct-TIR On,baseline,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context; model actions only",local_token_arrays_verified,591091,128,1022
+historical-SFT/M00,baseline,entropy_t1_exact,independent SFT panel; generation T=.7 p=.95 max=3072; statistic entropy_t1_exact,frozen token summary + archived per-trajectory moments,879676,128,1024
+historical-SFT/M00,baseline,entropy_t07_exact,independent SFT panel; generation T=.7 p=.95 max=3072; statistic entropy_t07_exact,frozen token summary + archived per-trajectory moments,879676,128,1024
+historical-SFT/M00,baseline,mixed_group_entropy_t1_exact,independent SFT panel; generation T=.7 p=.95 max=3072; statistic mixed_group_entropy_t1_exact,frozen token summary + archived per-trajectory moments,481059,,
+historical-SFT/M00,baseline,surprisal_t1_sampled,independent SFT panel; generation T=.7 p=.95 max=3072; statistic surprisal_t1_sampled,frozen token summary + archived per-trajectory moments,879676,128,1024
+historical-SFT/M00,baseline,surprisal_t07_sampled,independent SFT panel; generation T=.7 p=.95 max=3072; statistic surprisal_t07_sampled,frozen token summary + archived per-trajectory moments,879676,128,1024
+historical-SFT/M05,baseline,entropy_t1_exact,independent SFT panel; generation T=.7 p=.95 max=3072; statistic entropy_t1_exact,frozen token summary + archived per-trajectory moments,816720,128,1024
+historical-SFT/M05,baseline,entropy_t07_exact,independent SFT panel; generation T=.7 p=.95 max=3072; statistic entropy_t07_exact,frozen token summary + archived per-trajectory moments,816720,128,1024
+historical-SFT/M05,baseline,mixed_group_entropy_t1_exact,independent SFT panel; generation T=.7 p=.95 max=3072; statistic mixed_group_entropy_t1_exact,frozen token summary + archived per-trajectory moments,354819,,
+historical-SFT/M05,baseline,surprisal_t1_sampled,independent SFT panel; generation T=.7 p=.95 max=3072; statistic surprisal_t1_sampled,frozen token summary + archived per-trajectory moments,816720,128,1024
+historical-SFT/M05,baseline,surprisal_t07_sampled,independent SFT panel; generation T=.7 p=.95 max=3072; statistic surprisal_t07_sampled,frozen token summary + archived per-trajectory moments,816720,128,1024
+historical-SFT/M10,baseline,entropy_t1_exact,independent SFT panel; generation T=.7 p=.95 max=3072; statistic entropy_t1_exact,frozen token summary + archived per-trajectory moments,810718,128,1024
+historical-SFT/M10,baseline,entropy_t07_exact,independent SFT panel; generation T=.7 p=.95 max=3072; statistic entropy_t07_exact,frozen token summary + archived per-trajectory moments,810718,128,1024
+historical-SFT/M10,baseline,mixed_group_entropy_t1_exact,independent SFT panel; generation T=.7 p=.95 max=3072; statistic mixed_group_entropy_t1_exact,frozen token summary + archived per-trajectory moments,415356,,
+historical-SFT/M10,baseline,surprisal_t1_sampled,independent SFT panel; generation T=.7 p=.95 max=3072; statistic surprisal_t1_sampled,frozen token summary + archived per-trajectory moments,810718,128,1024
+historical-SFT/M10,baseline,surprisal_t07_sampled,independent SFT panel; generation T=.7 p=.95 max=3072; statistic surprisal_t07_sampled,frozen token summary + archived per-trajectory moments,810718,128,1024
+historical-SFT/M16,baseline,entropy_t1_exact,independent SFT panel; generation T=.7 p=.95 max=3072; statistic entropy_t1_exact,frozen token summary + archived per-trajectory moments,843817,128,1024
+historical-SFT/M16,baseline,entropy_t07_exact,independent SFT panel; generation T=.7 p=.95 max=3072; statistic entropy_t07_exact,frozen token summary + archived per-trajectory moments,843817,128,1024
+historical-SFT/M16,baseline,mixed_group_entropy_t1_exact,independent SFT panel; generation T=.7 p=.95 max=3072; statistic mixed_group_entropy_t1_exact,frozen token summary + archived per-trajectory moments,358031,,
+historical-SFT/M16,baseline,surprisal_t1_sampled,independent SFT panel; generation T=.7 p=.95 max=3072; statistic surprisal_t1_sampled,frozen token summary + archived per-trajectory moments,843817,128,1024
+historical-SFT/M16,baseline,surprisal_t07_sampled,independent SFT panel; generation T=.7 p=.95 max=3072; statistic surprisal_t07_sampled,frozen token summary + archived per-trajectory moments,843817,128,1024
+historical-SFT/M22,baseline,entropy_t1_exact,independent SFT panel; generation T=.7 p=.95 max=3072; statistic entropy_t1_exact,frozen token summary + archived per-trajectory moments,814750,128,1024
+historical-SFT/M22,baseline,entropy_t07_exact,independent SFT panel; generation T=.7 p=.95 max=3072; statistic entropy_t07_exact,frozen token summary + archived per-trajectory moments,814750,128,1024
+historical-SFT/M22,baseline,mixed_group_entropy_t1_exact,independent SFT panel; generation T=.7 p=.95 max=3072; statistic mixed_group_entropy_t1_exact,frozen token summary + archived per-trajectory moments,367964,,
+historical-SFT/M22,baseline,surprisal_t1_sampled,independent SFT panel; generation T=.7 p=.95 max=3072; statistic surprisal_t1_sampled,frozen token summary + archived per-trajectory moments,814750,128,1024
+historical-SFT/M22,baseline,surprisal_t07_sampled,independent SFT panel; generation T=.7 p=.95 max=3072; statistic surprisal_t07_sampled,frozen token summary + archived per-trajectory moments,814750,128,1024
+historical-SFT/instruct_chat,baseline,entropy_t1_exact,independent SFT panel; generation T=.7 p=.95 max=3072; statistic entropy_t1_exact,frozen token summary + archived per-trajectory moments,685167,128,1024
+historical-SFT/instruct_chat,baseline,entropy_t07_exact,independent SFT panel; generation T=.7 p=.95 max=3072; statistic entropy_t07_exact,frozen token summary + archived per-trajectory moments,685167,128,1024
+historical-SFT/instruct_chat,baseline,mixed_group_entropy_t1_exact,independent SFT panel; generation T=.7 p=.95 max=3072; statistic mixed_group_entropy_t1_exact,frozen token summary + archived per-trajectory moments,309711,,
+historical-SFT/instruct_chat,baseline,surprisal_t1_sampled,independent SFT panel; generation T=.7 p=.95 max=3072; statistic surprisal_t1_sampled,frozen token summary + archived per-trajectory moments,685167,128,1024
+historical-SFT/instruct_chat,baseline,surprisal_t07_sampled,independent SFT panel; generation T=.7 p=.95 max=3072; statistic surprisal_t07_sampled,frozen token summary + archived per-trajectory moments,685167,128,1024
+historical-SFT/instruct_raw,baseline,entropy_t1_exact,independent SFT panel; generation T=.7 p=.95 max=3072; statistic entropy_t1_exact,frozen token summary + archived per-trajectory moments,1343159,128,1024
+historical-SFT/instruct_raw,baseline,entropy_t07_exact,independent SFT panel; generation T=.7 p=.95 max=3072; statistic entropy_t07_exact,frozen token summary + archived per-trajectory moments,1343159,128,1024
+historical-SFT/instruct_raw,baseline,mixed_group_entropy_t1_exact,independent SFT panel; generation T=.7 p=.95 max=3072; statistic mixed_group_entropy_t1_exact,frozen token summary + archived per-trajectory moments,837513,,
+historical-SFT/instruct_raw,baseline,surprisal_t1_sampled,independent SFT panel; generation T=.7 p=.95 max=3072; statistic surprisal_t1_sampled,frozen token summary + archived per-trajectory moments,1343159,128,1024
+historical-SFT/instruct_raw,baseline,surprisal_t07_sampled,independent SFT panel; generation T=.7 p=.95 max=3072; statistic surprisal_t07_sampled,frozen token summary + archived per-trajectory moments,1343159,128,1024
+M0,0,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",shared M0 anchor / local_token_arrays_verified,700804,128,1024
+Text-s3,0,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",shared M0 anchor / local_token_arrays_verified,700804,128,1024
+Uniform,0,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",shared M0 anchor / local_token_arrays_verified,700804,128,1024
+Text-s3,1,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",no comparable measurement located,,,
+Text-s3,2,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",no comparable measurement located,,,
+Text-s3,3,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",no comparable measurement located,,,
+Text-s3,4,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",no comparable measurement located,,,
+Text-s3,5,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",no comparable measurement located,,,
+Text-s3,6,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",no comparable measurement located,,,
+Text-s3,7,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",no comparable measurement located,,,
+Text-s3,8,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",no comparable measurement located,,,
+Text-s3,9,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",no comparable measurement located,,,
+Text-s3,10,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",no comparable measurement located,,,
+Text-s3,11,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",no comparable measurement located,,,
+Text-s3,12,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",no comparable measurement located,,,
+Text-s3,13,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",no comparable measurement located,,,
+Text-s3,14,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",no comparable measurement located,,,
+Text-s3,15,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",no comparable measurement located,,,
+Uniform,1,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",no comparable measurement located,,,
+Uniform,2,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",no comparable measurement located,,,
+Uniform,3,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",no comparable measurement located,,,
+Uniform,4,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",no comparable measurement located,,,
+Uniform,5,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",no comparable measurement located,,,
+Uniform,6,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",no comparable measurement located,,,
+Uniform,7,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",no comparable measurement located,,,
+Uniform,8,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",no comparable measurement located,,,
+Uniform,9,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",no comparable measurement located,,,
+Uniform,10,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",no comparable measurement located,,,
+Uniform,11,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",no comparable measurement located,,,
+Uniform,12,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",no comparable measurement located,,,
+Uniform,13,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",no comparable measurement located,,,
+Uniform,14,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",no comparable measurement located,,,
+Uniform,15,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",no comparable measurement located,,,
+Text-s1-zero-TIR,1,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",no comparable measurement located,,,
+Text-s1-zero-TIR,2,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",no comparable measurement located,,,
+Text-s1-zero-TIR,3,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",no comparable measurement located,,,
+Text-s1-zero-TIR,4,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",no comparable measurement located,,,
+Text-s1-zero-TIR,6,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",no comparable measurement located,,,
+Text-s1-zero-TIR,7,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",no comparable measurement located,,,
+Text-s1-zero-TIR,8,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",no comparable measurement located,,,
+Text-s1-zero-TIR,9,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",no comparable measurement located,,,
+Text-s1-zero-TIR,11,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",no comparable measurement located,,,
+Text-s1-zero-TIR,12,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",no comparable measurement located,,,
+Text-s1-zero-TIR,13,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",no comparable measurement located,,,
+TIR-s1-On,5,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",no comparable measurement located,,,
+TIR-s1-Off,5,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",no comparable measurement located,,,
+TIR-s2-On,5,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",no comparable measurement located,,,
+TIR-s2-Off,5,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",no comparable measurement located,,,
+TIR-s3-On,5,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",no comparable measurement located,,,
+TIR-s3-Off,5,full-vocabulary exact,"formal fixed 128 × 8, T=1 p=1, 3000 completion, 4096 context",no comparable measurement located,,,

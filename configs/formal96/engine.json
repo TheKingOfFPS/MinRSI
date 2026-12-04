@@ -1,0 +1,23 @@
+{
+  "hardware": "RTX 4090",
+  "batch_invariant": true,
+  "request_width": 96,
+  "max_num_seqs": 128,
+  "max_num_batched_tokens": 8192,
+  "dtype": "bfloat16",
+  "attention": "TRITON_ATTN",
+  "gpu_memory_utilization": 0.94,
+  "enforce_eager": true,
+  "cuda_graph": false,
+  "enable_prefix_caching": false,
+  "context": 4096,
+  "completion": 3000,
+  "max_turns": 4,
+  "greedy_temperature": 0.0,
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "draws": 32,
+  "competition_questions": 130,
+  "questions": 14810,
+  "seed_scope": 20261127
+}

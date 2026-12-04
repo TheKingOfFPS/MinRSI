@@ -1,0 +1,15 @@
+{
+  "profile": "online-s2",
+  "release": "835f9cdd2573108a0e6ecb66a8718f265ee0991f43aec7fae8cfc1baefc1074d",
+  "release_manifest_sha256": "b30db88c20cd61e99b51835a77de8dfefb26defecb30ec782fce9886c5f5af04",
+  "historical_r5_manifest": "405ceab1a1f331c5fddb1829c8a117541635004ffdf5b3a780716e1c3876780f",
+  "first_step": 626,
+  "last_generation": 15,
+  "pool": {
+    "slots": 16,
+    "active": 8,
+    "spares": 2
+  },
+  "historical_image": "sha256:26eaedfaf6c5360ab4db5dad6d7cd971d2a4698548fdb568d067ead8a7cb0513",
+  "r6_schedule_sha256": "301e358d434c0d15647e2b58d84d5732e30c5fbb334aacd69bf48f081c8d2bbc"
+}

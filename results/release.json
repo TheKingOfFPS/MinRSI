@@ -1,0 +1,195 @@
+{
+  "version": "V5-final-outcomes-20261204-v2",
+  "configurations": 27,
+  "effective_trajectories": 512190,
+  "full_scores": {
+    "1": 280842,
+    "0": 231014,
+    "unresolved": 334
+  },
+  "applied_rule": "V5 v2: model_budget and observation_budget score 0; otherwise retain sealed semantic verdict",
+  "model_budget_or_observation_budget": 51256,
+  "release_sha256": "3e309879c19d8892445fd62080f5a864022352b761b5af34ddc00519dee3cb70",
+  "tables": [
+    {
+      "file": "results/external/benchmark_scores_all.csv",
+      "rows": 9720,
+      "source_sha256": "fb8458de7da9b0251bf83066704f12939fc10135b793f5cafa3d8c9c6b1590de",
+      "public_sha256": "0005c355da2dc148813aaf03b1cb7627cadfd1e2999f130959cc8e5744408c11"
+    },
+    {
+      "file": "results/external/benchmark_r14_multiseed.csv",
+      "rows": 1828,
+      "source_sha256": "e3f91254c715d39fe6bffe6b173d3b7811bba22aa66f8369063b6840c5b59afa",
+      "public_sha256": "03f94dbd3e8eb4e9369fc13b93bddf92c2dcfa8128ce8990b644e7e8706f91b8"
+    },
+    {
+      "file": "results/external/benchmark_r14_paired_gaps.csv",
+      "rows": 9140,
+      "source_sha256": "586d5c60fc990dd47cddf7968e152e95f7ce3125fa032faac6210047eae2d424",
+      "public_sha256": "e3ba663c7b75421fc1075de7d2028932bbbbd5108b82621e385afc4b9ae103eb"
+    },
+    {
+      "file": "results/external/mask_registry.csv",
+      "rows": 8,
+      "source_sha256": "873943c7aee7c5a854dab32cbade0d9be665bb17ecec03c8177871ecd7dc897e",
+      "public_sha256": "e89cfbbae9e7037fd5363fe5b9ce3a00f6117d0e2325712129679cf3e3e279e6"
+    },
+    {
+      "file": "results/external/r14_interaction.csv",
+      "rows": 1828,
+      "source_sha256": "631142bab3c6bc275fe68a134339bc805a5ececb02fb41147e390a8da7fdc2d1",
+      "public_sha256": "1b633032d9f8c037ac35156f8250962433e69fed6435271e5c20dd96c6c80f7f"
+    },
+    {
+      "file": "results/external/r14_seed_points.csv",
+      "rows": 5472,
+      "source_sha256": "2ca05c6527ea9faf44a8d759a1d81b9c1d4f65ba4aa123c200c8300f979a77a7",
+      "public_sha256": "b894a08aff62c602461e6cfcbfdfdcee857daa4a5773e8c88c889defcce654ed"
+    },
+    {
+      "file": "results/efficiency/inference_compute_efficiency.csv",
+      "rows": 54,
+      "source_sha256": "b9e974801e6ea2979bea1091b54e2e7fa1a95dd4cedea71aab343e6908f2890a",
+      "public_sha256": "7abd6b6c94816565a993b78015ee12e30d3d5af324d75d6c0f321a783950d642"
+    },
+    {
+      "file": "results/efficiency/internal_greedy_efficiency.csv",
+      "rows": 64,
+      "source_sha256": "7d591dad7ce64b559ef7a49e606f31a738265aaf89c6bbdaabeafc7eeb5651e8",
+      "public_sha256": "067063d1c03253c4ed05852d591fce64d3361e719dfebf5f1f68423bf1e71057"
+    },
+    {
+      "file": "results/internal/generation_metrics_all.csv",
+      "rows": 105,
+      "source_sha256": "5fe5ddbc9dc2c839323515cf6400d9f7fe787006aa7c4a2753e9b77470191067",
+      "public_sha256": "11bcab5c3dead5e3bc6b477dd9727217404831187decc94b1fe495d42dac77d4"
+    },
+    {
+      "file": "results/internal/strategy_evolution.csv",
+      "rows": 70,
+      "source_sha256": "ef2908faf4460d4117a96c6d9339c4e40dd8fede30702f963563d7815232c153",
+      "public_sha256": "c32c41e3bce366cd174da75789627a2512d317a5a4d45f83ed2c577f25eeb468"
+    },
+    {
+      "file": "results/internal/fixed_item_paths.csv",
+      "rows": 32,
+      "source_sha256": "6048c9d14024ecb9fc3e43a8c955e2020df6af938ab9468d475792f425082d47",
+      "public_sha256": "f4fc67346fc9e85cc3085ea9c56cdc210fa80f1a8c340e33cd6828553d9373aa"
+    },
+    {
+      "file": "results/internal/reward_shuffle_control.csv",
+      "rows": 12,
+      "source_sha256": "8a8ffcd740564ac50328e59a32565feb518539e9d2e59dbef03934a957e870cd",
+      "public_sha256": "953ce6a2f542c69e7e266fdfb4e42008a054b116c377f50ee99bf8b009da504e"
+    },
+    {
+      "file": "results/internal/tool_behavior.csv",
+      "rows": 35,
+      "source_sha256": "4cb9ebc79db652a4d0c41cd7c16ee9a7246e0d0ec556c8a01fe578c225a4eca7",
+      "public_sha256": "e4cdf9cef1daba6988858b6f6173e03eaff0f0d3fa8f448849dd4ca078e013c2"
+    },
+    {
+      "file": "results/internal/r17_stability.csv",
+      "rows": 15,
+      "source_sha256": "2d665296d99d66b737e3f31fde182dc35426acd4391fb5a2768e3fd50a0fca96",
+      "public_sha256": "5ba8c1933469ec383057b8f0c673330510f628ff85bc20313bb1f26aaf7e76f8"
+    },
+    {
+      "file": "results/internal/r17_transitions.csv",
+      "rows": 12,
+      "source_sha256": "aa5497d539168286666585b34b172c1bdb765d72afe72f06335389c07a84fcc3",
+      "public_sha256": "a62885860cdd8dc4dc1ae971e5c0ff583963d0e6295255baba874afc216704a0"
+    },
+    {
+      "file": "results/internal/zero_shot_R00_R15_plot_data.csv",
+      "rows": 48,
+      "source_sha256": "cadb7865d4557659eca1ef1d27c0ab6df98e098a5fe07564eb91512b67187cd6",
+      "public_sha256": "ab719ccf1f62a932c208c8f2f0b19d0d74ee502c54d93301af1ef7a7c7d7c2c1"
+    },
+    {
+      "file": "results/internal/entropy_exact_by_generation.csv",
+      "rows": 136,
+      "source_sha256": "2929c20f1c41013c5c21e63f7b2c431abe93fdc7ff4224892de07435622307ac",
+      "public_sha256": "a0acfd84f5d2f40f292a7a85cdc8fc80d361d7bc7b92f6fd0520f64639fe45ae"
+    },
+    {
+      "file": "results/internal/entropy_panel_coverage.csv",
+      "rows": 197,
+      "source_sha256": "da1260ab509bd818b19efef1751622956e5802f633b191d6881eaf0243a5d1c1",
+      "public_sha256": "c8c8f2db9646476d1923f5a6f237460533a4a9a70a94c92ef74e04cef61da9b2"
+    },
+    {
+      "file": "results/internal/scaf_generation_curves.csv",
+      "rows": 207,
+      "source_sha256": "ca8fe9600028ab711fe833afcd5ea57127b7ab963acef9486b7861038d650c4d",
+      "public_sha256": "dff4334960a425f83371bfa848699006ee84dcdaaccbdd6bffc2fe4df0fb5706"
+    },
+    {
+      "file": "results/internal/scaf_action_selection.csv",
+      "rows": 264,
+      "source_sha256": "7c474fa1b7759ef7c3454447c2cc3ef31e109e3c3ba76bad9a4bce32b9d03c65",
+      "public_sha256": "7e448f52f75fe98350d433da92398ea6c4f51e731c20156186fae756adcffd52"
+    },
+    {
+      "file": "results/internal/scaf_exact_entropy.csv",
+      "rows": 68,
+      "source_sha256": "09c7937a3d5b6bc5311b05b4090fc555dc6886a72908ecb5943be7945b68a939",
+      "public_sha256": "00bd0c61728fc0ede4c5c6281600ab1931644cf525161ea808f291e2be92c5e0"
+    },
+    {
+      "file": "results/internal/endpoint_scores.csv",
+      "rows": 16,
+      "source_sha256": "697f401fffe29d7a70fbaff893e57c6cb3b3a4dc9c542a96f9c436a6fa68b5e2",
+      "public_sha256": "c764fcec98b950913ba75f6864862c6780683ae2a4ba98f4dd4fe429a097fd79"
+    },
+    {
+      "file": "results/internal/endpoint_multiseed.csv",
+      "rows": 4,
+      "source_sha256": "8f89faa7f260d0ae7611e5eaeca508b4925d643115cc12223ed274915f44b890",
+      "public_sha256": "bb64d6f40b5e5ffdae0be546d0418888fb065adb163c7cc8a22cdd72e1f2f023"
+    },
+    {
+      "file": "results/internal/endpoint_gaps.csv",
+      "rows": 2,
+      "source_sha256": "516071506cfb04e9e49919b401fbb8cd22b8d1295448ba761a2fdf5da0a4944d",
+      "public_sha256": "13302ec948e57f6ebca329a085bcaa949d0d2c9357e6305ec3f589bdc6b50e8f"
+    },
+    {
+      "file": "results/internal/generation_costs.csv",
+      "rows": 117,
+      "source_sha256": "bcc64725549d08a5a1f7aaa83b6efe8b0aa18063259a488f761b78199f54a622",
+      "public_sha256": "b05e6275050c9b79836ca664dd648f45f29cc790635174ed7d58eb14e47e4ea8"
+    },
+    {
+      "file": "results/internal/first_attainment.csv",
+      "rows": 12,
+      "source_sha256": "92b3f06b4e69d822dcf7a72b52df1a9abdc017f04957d923d84bc525f3522aee",
+      "public_sha256": "c7aa011596114dd2e53a3c100952dec723dccfdb143d84b683b6ea374036c1cc"
+    },
+    {
+      "file": "manifests/models.csv",
+      "rows": 27,
+      "source_sha256": "0602044a4df54d6a3c051e6bf991d9362670d1f2e8ce311ec915450bd301cd63",
+      "public_sha256": "360c45ca0f27eeffa4ba5be464434d87c7bd0ab058ae42d60c41f49d09efe245"
+    },
+    {
+      "file": "manifests/external_protocols.csv",
+      "rows": 54,
+      "source_sha256": "3a86203de359f3bf4fd2a21af3536a2f0a26385a590e0fee485189c6f682872a",
+      "public_sha256": "021b99c233820cd457e541e389554c98ae32b3f648dbe1a5a531b0fa349073b2"
+    },
+    {
+      "file": "results/external/math_strata.csv",
+      "rows": 2592,
+      "source_sha256": "7c4f0583398dbc214f2768df8f6c85eb08357864098cbed56cd0903c20fbf8f2",
+      "public_sha256": "e2222ee2314bd9052460cd81b64bcda4b9471334cf4600254a3939c47e4161c2"
+    },
+    {
+      "file": "results/efficiency/compute_summary.csv",
+      "rows": 12,
+      "source_sha256": "82fc4f92b70c149d840db786962e0fbb788aab6409dac470b1f17271d893f41c",
+      "public_sha256": "c8c72b6dccd40c01b91a95143b908764a8d0d57c1ffd54d3fed0c64d64b5f050"
+    }
+  ]
+}

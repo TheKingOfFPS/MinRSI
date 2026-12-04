@@ -1,0 +1,118 @@
+method,seed,generation,device,candidate_job_h,parent_joint_job_h,cum_through_selection_h,cumulative_h,generation_h,timing,update_h,cumulative_update_h
+ScafRSI,1,0,RTX 4090,0.0,4.462021639082167,0.0,4.462021639082167,4.462021639082167,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,1,1,RTX 4090,0.9171365205188179,4.068863079133185,5.379158159600984,9.448021238734169,4.985999599652002,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,1,2,RTX 4090,0.8814446958625275,4.090751342766841,10.329465934596696,14.420217277363538,4.972196038629368,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,1,3,RTX 4090,0.9175070423698828,4.091958968014483,15.33772431973342,19.429683287747903,5.009466010384365,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,1,4,RTX 4090,0.8773889970168885,4.0358245259300904,20.307072284764793,24.34289681069488,4.913213522946979,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,1,5,RTX 4090,0.8810972167510125,4.078922726596162,25.223994027445894,29.302916754042055,4.9600199433471746,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,1,6,RTX 4090,0.878918325436405,4.097480446655924,30.18183507947846,34.27931552613438,4.976398772092329,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,1,7,RTX 4090,0.8704799097291349,4.107693355424562,35.14979543586352,39.25748879128808,4.978173265153697,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,1,8,RTX 4090,0.8952145087330914,4.281194126473662,40.15270330002117,44.43389742649484,5.176408635206753,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,1,9,RTX 4090,0.8833955750316898,4.080401189783847,45.31729300152653,49.39769419131037,4.9637967648155366,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,1,10,RTX 4090,0.8776816131120238,4.050286974513955,50.275375804422396,54.32566277893635,4.927968587625978,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,1,11,RTX 4090,0.8925957465382656,4.088395930867927,55.21825852547461,59.30665445634254,4.980991677406193,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,1,12,RTX 4090,0.8747035109683768,4.076680666020838,60.181357967310916,64.25803863333175,4.951384176989215,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,1,13,RTX 4090,0.8654787835173515,4.099554372603825,65.1235174168491,69.22307178945293,4.9650331561211765,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,1,14,RTX 4090,0.9031572709650371,4.084774784269975,70.12622906041797,74.21100384468794,4.987932055235012,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,1,15,RTX 4090,0.9555285765803676,4.53616913946035,75.1665324212683,79.70270156072866,5.491697716040718,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,1,16,RTX 4090,1.0359414237716962,4.391735784960781,80.73864298450036,85.13037876946113,5.427677208732478,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,1,17,RTX 4090,0.883029003469144,4.097954088566152,86.01340777293028,90.11136186149643,4.980983092035296,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,1,18,RTX 4090,0.9182822120836419,4.155202931723972,91.02964407358007,95.18484700530405,5.073485143807614,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,1,19,RTX 4090,0.9876893345507172,4.110357898588862,96.17253633985477,100.28289423844363,5.098047233139579,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,1,20,RTX 4090,0.8861865447818613,4.080684886782223,101.1690807832255,105.24976567000772,4.966871431564085,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,1,21,RTX 4090,0.8711970670192711,4.0302602030008305,106.12096273702699,110.15122294002782,4.901457270020102,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,1,22,RTX 4090,0.8617374469479544,0.48342279697639046,111.01296038697578,111.49638318395216,1.3451602439243449,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,2,0,RTX 4090,0.0,4.073499405747506,0.0,4.073499405747506,4.073499405747506,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,2,1,RTX 4090,0.861703902740038,3.9548404686944236,4.9352033084875435,8.890043777181967,4.816544371434461,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,2,2,RTX 4090,0.8587285239811172,3.991303834343886,9.748772301163084,13.740076135506971,4.850032358325003,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,2,3,RTX 4090,0.885070881542989,4.087304987274143,14.62514701704996,18.712452004324103,4.972375868817132,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,2,4,RTX 4090,0.8666934668978016,4.025134258247239,19.579145471221903,23.604279729469145,4.891827725145041,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,2,5,RTX 4090,0.8450924292406611,3.911878604176325,24.449372158709807,28.36125076288613,4.756971033416987,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,2,6,RTX 4090,0.8403056071958014,3.9832125344755416,29.20155637008193,33.18476890455747,4.823518141671343,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,2,7,RTX 4090,1.110419490194375,4.044085439858674,34.29518839475185,38.33927383461052,5.154504930053049,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,2,8,RTX 4090,0.8421712641929561,4.014552566342495,39.18144509880348,43.195997665145974,4.856723830535451,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,2,9,RTX 4090,0.8530063549204756,4.009816827426807,44.04900402006645,48.05882084749326,4.862823182347283,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,2,10,RTX 4090,0.8426096360004481,3.984763446870816,48.901430483493705,52.88619393036452,4.827373082871264,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,2,11,RTX 4090,0.8554629528388613,4.185632076047865,53.74165688320338,57.92728895925124,5.041095028886726,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,2,12,RTX 4090,0.8727885466644592,4.0237686022277925,58.8000775059157,62.82384610814349,4.896557148892252,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,2,13,RTX 4090,0.8591984622412646,4.03628631407298,63.68304457038476,67.71933088445773,4.895484776314245,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,2,14,RTX 4090,0.870022836822706,4.058850372782843,68.58935372128045,72.64820409406329,4.928873209605549,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,2,15,RTX 4090,0.8476178872807133,3.9780590646434573,73.49582198134401,77.47388104598745,4.82567695192417,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,2,16,RTX 4090,0.8487022727068849,3.8967355615732315,78.32258331869434,82.21931888026756,4.745437834280116,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,2,17,RTX 4090,0.8536824597548953,4.11613522286695,83.07300134002246,87.18913656288942,4.969817682621845,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,2,18,RTX 4090,0.9857863139375371,4.073858982722546,88.17492287682695,92.2487818595495,5.059645296660084,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,2,19,RTX 4090,0.8385746737163411,4.060670670853255,93.08735653326583,97.14802720411909,4.899245344569596,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,2,20,RTX 4090,0.8415169777935888,4.011881569988392,97.98954418191268,102.00142575190107,4.853398547781981,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,2,21,RTX 4090,0.8453921548612158,4.0771206570681855,102.84681790676228,106.92393856383046,4.922512811929401,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,2,22,RTX 4090,0.6174120648518956,0.47907971750168754,107.54135062868235,108.02043034618404,1.0964917823535831,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,3,0,RTX 4090,0.0,4.1272064192433024,0.0,4.1272064192433024,4.1272064192433024,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,3,1,RTX 4090,0.8661668068166666,4.115402080977801,4.993373226059969,9.10877530703777,4.9815688877944675,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,3,2,RTX 4090,0.8507899163910446,4.09585664107613,9.959565223428815,14.055421864504947,4.946646557467175,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,3,3,RTX 4090,0.8433272357524321,4.105342131445585,14.898749100257378,19.004091231702965,4.9486693671980175,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,3,4,RTX 4090,0.8414707272739744,4.086724082063108,19.84556195897694,23.932286041040047,4.928194809337082,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,3,5,RTX 4090,0.8580920151209122,4.133966686019493,24.79037805616096,28.924344742180452,4.9920587011404045,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,3,6,RTX 4090,0.8516679053719984,4.047867447317759,29.77601264755245,33.82388009487021,4.899535352689758,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,3,7,RTX 4090,0.841411973193624,4.045555583824752,34.665292068063835,38.710847651888585,4.886967557018377,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,3,8,RTX 4090,0.8631194725099098,4.222740037256477,39.57396712439849,43.79670716165497,5.085859509766387,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,3,9,RTX 4090,0.8680775928560049,4.068224599389618,44.664784754510976,48.73300935390059,4.9363021922456225,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,3,10,RTX 4090,0.8501365749127903,4.089097587061955,49.58314592881338,53.67224351587534,4.9392341619747455,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,3,11,RTX 4090,0.8785820842976034,4.082048200426119,54.55082560017294,58.63287380059906,4.960630284723722,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,3,12,RTX 4090,0.8549235655972733,4.118876109137523,59.48779736619633,63.60667347533386,4.973799674734797,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,3,13,RTX 4090,0.8563657508268565,4.115123703513398,64.46303922616072,68.57816292967411,4.971489454340254,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,3,14,RTX 4090,0.881009609377361,4.1128387618916005,69.45917253905147,73.57201130094307,4.993848371268961,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,3,15,RTX 4090,0.6350799708003049,4.1124478307455625,74.20709127174338,78.31953910248895,4.747527801545868,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,3,16,RTX 4090,0.8707347943886029,4.070491174056854,79.19027389687754,83.2607650709344,4.9412259684454565,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,3,17,RTX 4090,0.8439001333893328,3.978888001458901,84.10466520432372,88.08355320578264,4.822788134848234,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,3,18,RTX 4090,0.8570788563604906,4.023181793388277,88.94063206214312,92.9638138555314,4.8802606497487675,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,3,19,RTX 4090,0.8501749622275302,4.086364000437574,93.81398881775893,97.90035281819651,4.936538962665105,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,3,20,RTX 4090,0.8468989938203272,4.071740745804078,98.74725181201684,102.81899255782092,4.918639739624405,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,3,21,RTX 4090,0.8381046503284921,4.051268966383391,103.65709720814941,107.7083661745328,4.889373616711883,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+ScafRSI,3,22,RTX 4090,0.8746833008364127,0.502472103003529,108.58304947536921,109.08552157837273,1.3771554038399416,summed GPU-job wall hours including retries; parent jobs tagged by checkpoint,,
+MinRSI,1,0,A100,,,,0,0,summed measured generation main-process occupancy; update receipts reported separately,0,0
+MinRSI,1,1,A100,,,,2.155414047572348,2.155414047572348,summed measured generation main-process occupancy; update receipts reported separately,1.749309472949244,1.749309472949244
+MinRSI,1,2,A100,,,,4.299025158683459,2.143611111111111,summed measured generation main-process occupancy; update receipts reported separately,1.757675373660297,3.506984846609541
+MinRSI,1,3,A100,,,,6.409025158683459,2.11,summed measured generation main-process occupancy; update receipts reported separately,1.7326166920989958,5.239601538708537
+MinRSI,1,4,A100,,,,8.464302936461237,2.055277777777778,summed measured generation main-process occupancy; update receipts reported separately,1.6833249193455817,6.9229264580541185
+MinRSI,1,5,A100,,,,10.553747380905682,2.0894444444444447,summed measured generation main-process occupancy; update receipts reported separately,1.6886284663424724,8.611554924396591
+MinRSI,1,6,A100,,,,12.57041404757235,2.0166666666666666,summed measured generation main-process occupancy; update receipts reported separately,1.6451734063448384,10.25672833074143
+MinRSI,1,7,A100,,,,14.554580714239016,1.9841666666666666,summed measured generation main-process occupancy; update receipts reported separately,1.6225037734143228,11.879232104155752
+MinRSI,1,8,A100,,,,16.514858492016792,1.9602777777777778,summed measured generation main-process occupancy; update receipts reported separately,1.6039988127759555,13.483230916931708
+MinRSI,1,9,A100,,,,18.415414047572348,1.9005555555555556,summed measured generation main-process occupancy; update receipts reported separately,1.5484240593693943,15.031654976301102
+MinRSI,1,10,A100,,,,20.309025158683458,1.8936111111111111,summed measured generation main-process occupancy; update receipts reported separately,1.5187189169864481,16.55037389328755
+MinRSI,1,11,A100,,,,22.184302936461236,1.8752777777777778,summed measured generation main-process occupancy; update receipts reported separately,1.5251608316005312,18.07553472488808
+MinRSI,1,12,A100,,,,24.033191825350126,1.8488888888888888,summed measured generation main-process occupancy; update receipts reported separately,1.5041008936148137,19.579635618502895
+MinRSI,1,13,A100,,,,25.88516201376915,1.851970188419024,summed measured generation main-process occupancy; update receipts reported separately,1.48283428434593,21.062469902848825
+MinRSI,1,14,A100,,,,27.748495347102484,1.8633333333333333,summed measured generation main-process occupancy; update receipts reported separately,1.50814722074144,22.570617123590264
+MinRSI,1,15,A100,,,,29.619258681734404,1.87076333463192,summed measured generation main-process occupancy; update receipts reported separately,1.4903739453029508,24.060991068893216
+MinRSI,2,0,A100,,,,0,0,summed measured generation main-process occupancy; update receipts reported separately,0,0
+MinRSI,2,1,A100,,,,2.1854584941599104,2.1854584941599104,summed measured generation main-process occupancy; update receipts reported separately,1.7610873977281154,1.7610873977281154
+MinRSI,2,2,A100,,,,4.305458494159911,2.12,summed measured generation main-process occupancy; update receipts reported separately,1.7389747164041425,3.500062114132258
+MinRSI,2,3,A100,,,,6.365736271937688,2.060277777777778,summed measured generation main-process occupancy; update receipts reported separately,1.68144137743757,5.181503491569828
+MinRSI,2,4,A100,,,,8.410458494159911,2.044722222222222,summed measured generation main-process occupancy; update receipts reported separately,1.6811030337338646,6.8626065253036925
+MinRSI,2,5,A100,,,,10.434401554001703,2.0239430598417916,summed measured generation main-process occupancy; update receipts reported separately,1.642661280349518,8.50526780565321
+MinRSI,2,6,A100,,,,12.453577404552036,2.0191758505503334,summed measured generation main-process occupancy; update receipts reported separately,1.6404152183007035,10.145683023953913
+MinRSI,2,7,A100,,,,14.42052184899648,1.9669444444444444,summed measured generation main-process occupancy; update receipts reported separately,1.6114047150857125,11.757087739039624
+MinRSI,2,8,A100,,,,16.349966293440925,1.9294444444444445,summed measured generation main-process occupancy; update receipts reported separately,1.5783060944763323,13.335393833515957
+MinRSI,2,9,A100,,,,18.28468851566315,1.9347222222222222,summed measured generation main-process occupancy; update receipts reported separately,1.582724945676099,14.918118779192056
+MinRSI,2,10,A100,,,,20.199410737885373,1.9147222222222222,summed measured generation main-process occupancy; update receipts reported separately,1.5412249314872961,16.459343710679352
+MinRSI,2,11,A100,,,,22.101632960107594,1.9022222222222223,summed measured generation main-process occupancy; update receipts reported separately,1.544079412379716,18.00342312305907
+MinRSI,2,12,A100,,,,23.95191073788537,1.8502777777777777,summed measured generation main-process occupancy; update receipts reported separately,1.5019521791663848,19.505375302225453
+MinRSI,2,13,A100,,,,25.756355182329816,1.8044444444444445,summed measured generation main-process occupancy; update receipts reported separately,1.4660528048402113,20.971428107065663
+MinRSI,2,14,A100,,,,27.567744071218705,1.811388888888889,summed measured generation main-process occupancy; update receipts reported separately,1.4710426770838805,22.442470784149542
+MinRSI,2,15,A100,,,,29.42048390818967,1.8527398369709651,summed measured generation main-process occupancy; update receipts reported separately,1.4928509350048584,23.935321719154402
+MinRSI,3,0,A100,,,,0,0,summed measured generation main-process occupancy; update receipts reported separately,0,0
+MinRSI,3,1,A100,,,,2.2007376742362976,2.2007376742362976,summed measured generation main-process occupancy; update receipts reported separately,1.7684942577386067,1.7684942577386067
+MinRSI,3,2,A100,,,,4.349071007569631,2.1483333333333334,summed measured generation main-process occupancy; update receipts reported separately,1.7634197969858845,3.531914054724491
+MinRSI,3,3,A100,,,,6.437959896458519,2.088888888888889,summed measured generation main-process occupancy; update receipts reported separately,1.7139865473988984,5.24590060212339
+MinRSI,3,4,A100,,,,8.485182118680742,2.047222222222222,summed measured generation main-process occupancy; update receipts reported separately,1.67942895726456,6.92532955938795
+MinRSI,3,5,A100,,,,10.539904340902964,2.0547222222222223,summed measured generation main-process occupancy; update receipts reported separately,1.6609036878294623,8.586233247217413
+MinRSI,3,6,A100,,,,12.527959896458519,1.9880555555555555,summed measured generation main-process occupancy; update receipts reported separately,1.6330953848211922,10.219328632038605
+MinRSI,3,7,A100,,,,14.510459896458519,1.9825,summed measured generation main-process occupancy; update receipts reported separately,1.6174850558846567,11.836813687923263
+MinRSI,3,8,A100,,,,16.476571007569632,1.9661111111111111,summed measured generation main-process occupancy; update receipts reported separately,1.6077420748920284,13.444555762815291
+MinRSI,3,9,A100,,,,18.410737674236298,1.9341666666666666,summed measured generation main-process occupancy; update receipts reported separately,1.5674552595320468,15.012011022347338
+MinRSI,3,10,A100,,,,20.369626563125188,1.958888888888889,summed measured generation main-process occupancy; update receipts reported separately,1.5860368850682345,16.598047907415573
+MinRSI,3,11,A100,,,,22.2757376742363,1.906111111111111,summed measured generation main-process occupancy; update receipts reported separately,1.558851886148461,18.156899793564033
+MinRSI,3,12,A100,,,,24.211293229791856,1.9355555555555555,summed measured generation main-process occupancy; update receipts reported separately,1.5577973152774696,19.714697108841502
+MinRSI,3,13,A100,,,,26.078237674236302,1.8669444444444445,summed measured generation main-process occupancy; update receipts reported separately,1.5147018546109192,21.22939896345242
+MinRSI,3,14,A100,,,,27.975737674236303,1.8975,summed measured generation main-process occupancy; update receipts reported separately,1.553577117417525,22.782976080869947
+MinRSI,3,15,A100,,,,29.914651132755814,1.9389134585195118,summed measured generation main-process occupancy; update receipts reported separately,1.5692102853224303,24.352186366192377

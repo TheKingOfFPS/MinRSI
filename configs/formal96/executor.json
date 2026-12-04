@@ -1,0 +1,9 @@
+{
+  "receipt_sha256": "138ce02ef40db14dba97af7cd496285f235826d0d9c3872d5101824ec1185a7f",
+  "image_id": "sha256:26eaedfaf6c5360ab4db5dad6d7cd971d2a4698548fdb568d067ead8a7cb0513",
+  "pool_profile": {
+    "slots": 4,
+    "active": 2,
+    "spares": 0
+  }
+}

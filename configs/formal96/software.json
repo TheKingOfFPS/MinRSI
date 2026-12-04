@@ -1,0 +1,42 @@
+{
+  "python": "3.11.17",
+  "cuda": "12.6",
+  "packages": {
+    "torch": {
+      "version": "2.13.0+cu126",
+      "module_sha256": "cf40c075c95864036e835795756d69b8cccfafa76f3bcde5eba9d06065ccd3d1"
+    },
+    "vllm": {
+      "version": "0.32.0",
+      "module_sha256": "087e15875e49ba50f4969c2229d450bb8397302ea9344b3a3bd06ee400263ebd"
+    },
+    "triton": {
+      "version": "3.7.1",
+      "module_sha256": "fc8d0ce7535a4773769dfdcdb3a8b7bcee1bf58d3d03cc318529104c1e1431fd"
+    },
+    "transformers": {
+      "version": "5.19.0",
+      "module_sha256": "af7867325306501e495acaca93c1c4d603849cca6614ed23510bb17c2da63ac6"
+    },
+    "peft": {
+      "version": "0.21.2",
+      "module_sha256": "0d75f5e7919bbc0906ba285d5b5309b0d49a16a9cd87524225eae1cd480f79af"
+    },
+    "tokenizers": {
+      "version": "0.23.3",
+      "module_sha256": "b1cee924695651af5c3dab98e8c34406ab355a2cc1d633228646c470210e649e"
+    },
+    "flashinfer-python": {
+      "version": "0.7.0.post1",
+      "module_sha256": "3b55705c9518870bd70578c1fad2068d120d4f12fd2d1c073423c812a3ad2b8c"
+    }
+  },
+  "source_files": {
+    "envs.py": "e963af06cf6c775fe285147e0d811ea5b4d679e5cbd6958980ec2a0d1da70694",
+    "model_executor/determinism/batch_invariant.py": "94e2f6453ad61dd085def8c95c64555b91fd8547e695fca3d530ae6a85b712b5",
+    "model_executor/determinism/batch_invariant_configs.py": "c950070fdb91ffe7f1e3e01420d64dcbda666edc3c2d692a21f96bd18f218802",
+    "v1/attention/backends/triton_attn.py": "8c886ae19377949ad98ad8fb492239f25d7f3168b30153c0dc1c1a120f4c44b9",
+    "v1/attention/backends/flash_attn.py": "e6637cb5a66c4284a32a634532a9c71c236249aa7f3dfefb34544984fc75663a",
+    "lora/ops/triton_ops/lora_shrink_op.py": "261e39f1831f2763691d746a8858ad5ed66d7a5fc9186fb361e9ab378324d113"
+  }
+}
