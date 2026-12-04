@@ -8,6 +8,20 @@ Use `scripts/evaluate_internal.py --help` for the four routes. `native` decodes 
 
 The Native TIR protocol keeps the original problem prompt and executes at a complete model-authored Python fence followed by the native output header. EOS ends a native trajectory. Up to four real executions share the 3,000-token completion budget with model actions. The context limit is 4,096. Per-question caps preserve the complete question. Persistent execution state belongs to one trajectory. Each actual model or observation span carries a source, token intervals and a scoring projection. Internal and external native TIR preserve their respective continuation seed maps. Official Instruct-TIR and ToRL use their registered model-specific semantics.
 
+## Released adapters
+
+The [Hub catalogue](https://huggingface.co/YuxiangLu/MinRSI-1.5B/blob/85432b8b92d000fcf034a6b68f583d4db8b72894/MODEL_MANIFEST.json) binds 97 adapters to the original Qwen2.5-Math-1.5B Base at revision `4a83ca6e4526a4f2da3aa259ec36c259f66b2ab2`. The [code registry](../manifests/checkpoints.csv) maps each permanent checkpoint to its Hub subfolder, original weight digest and two exact config digests. The Hub configs replace the training-time base path and pin the upstream revision. Formal external evaluation accepts the archived or corresponding portable configuration with the same registered weights.
+
+For example, download the Base and the Online TIR Seed 2 R14 adapter into separate directories in a Hub-authenticated environment. The adapter directory passed to PEFT or the evaluator contains both `adapter_model.safetensors` and `adapter_config.json`.
+
+```bash
+hf download Qwen/Qwen2.5-Math-1.5B --revision 4a83ca6e4526a4f2da3aa259ec36c259f66b2ab2 --local-dir "$BASE"
+hf download YuxiangLu/MinRSI-1.5B --revision 85432b8b92d000fcf034a6b68f583d4db8b72894 --include 'minrsi/online-tir/seed2/R14/*' --local-dir "$ADAPTERS"
+export S2_TIR_ADAPTER="$ADAPTERS/minrsi/online-tir/seed2/R14"
+```
+
+Use this directory for either `seed2-tir-r14-off` or `seed2-tir-r14-on`. For `seed2-text-r14` and its same-prefix zero-shot arm, select `minrsi/text/seed2/R14`. The external CLI covers the registered formal96 arms. For single-question inference at other measured generations, see the [Hub examples](https://huggingface.co/YuxiangLu/MinRSI-1.5B/tree/85432b8b92d000fcf034a6b68f583d4db8b72894/examples). The internal historical replay CLI takes a complete checkpoint with its signed progress files and a protected study bundle. The Hub distributes inference adapters.
+
 ## Formal external evaluation on RTX 4090
 
 | Parameter | Frozen value |

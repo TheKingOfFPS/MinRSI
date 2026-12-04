@@ -18,6 +18,27 @@ def canonical_model(value):
     return aliases.get(value, value)
 
 
+def verify_adapter(entry, directory):
+    """Bind a formal arm to the registered weight and an exact configuration digest."""
+    expected_weight = entry.get("adapter_sha256")
+    if not expected_weight:
+        require(directory is None, "Unexpected adapter")
+        return None
+    require(directory is not None, "This arm requires an adapter")
+    require(sha(directory / "adapter_model.safetensors") == expected_weight, "Adapter differs")
+    actual = sha(directory / "adapter_config.json")
+    original = entry["adapter_config_sha256"]
+    if actual == original:
+        return actual
+    with (ROOT / "manifests/checkpoints.csv").open(newline="") as stream:
+        matched = any(row["adapter_sha256"] == expected_weight
+                      and row["adapter_config_sha256"] == original
+                      and row["portable_config_sha256"] == actual
+                      for row in csv.DictReader(stream))
+    require(matched, "Adapter configuration differs")
+    return actual
+
+
 def table(path):
     with gzip.open(path,"rt") as f:
         return list(csv.DictReader(f))
@@ -80,13 +101,10 @@ def run(args,cfg,entry,work,fingerprint):
         assets=dict(entry["shards"],**{"config.json":entry["model_config_sha256"],"tokenizer.json":entry["tokenizer_sha256"]})
         assets.update(entry.get("files",{}))
         for k,h in assets.items():require(sha(weights/k)==h,"Incorrect weight/tokenizer asset: "+k)
-        if entry.get("adapter_sha256"):
-            require(args.adapter and sha(args.adapter/"adapter_model.safetensors")==entry["adapter_sha256"],"Adapter differs")
-            if entry.get("adapter_config_sha256"):require(sha(args.adapter/"adapter_config.json")==entry["adapter_config_sha256"],"Adapter configuration differs")
-        else:require(not args.adapter,"Unexpected adapter")
+        adapter_config = verify_adapter(entry, args.adapter)
         require(bool(args.parents)==("physical_parent" in entry),"This arm requires its actual matching parent archive")
         identity=dict(model=args.model,mode=args.mode,source=fingerprint,weights=assets,adapter=entry.get("adapter_sha256"),
-                      config=cfg,scope=inputs["roster_sha256"],parent=sha(args.parents/"COMPLETE.json") if args.parents else None,
+                      adapter_config_sha256=adapter_config,config=cfg,scope=inputs["roster_sha256"],parent=sha(args.parents/"COMPLETE.json") if args.parents else None,
                       executor=sha(args.executor_receipt) if args.executor_receipt else None)
         pin=pdigest(identity)
         if (work/"RUN.json").exists():require(read(work/"RUN.json")==identity,"Incompatible run directory")

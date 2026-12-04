@@ -54,7 +54,7 @@ def build(cfg, entry, weights, adapter, uuid, author):
             engine=SimpleNamespace(llm=llm,tokenizer=tok,encode=lambda q,cap:tok.encode(template.replace("[PROMPT]",q),add_special_tokens=False))
         elif parent.startswith(("r12-","r14-")):
             from online_engine import OnlineTIREngine
-            engine=OnlineTIREngine(uuid,allow_lora=True,model_path=weights,tokenizer_path=weights,max_turns=4,sandbox_workers=4)
+            engine=OnlineTIREngine(uuid,allow_lora=True,model_path=weights,tokenizer_path=weights,max_turns=4)
             engine.load_adapter(1500 if parent.startswith("r12-") else 1750,adapter)
         else:
             from model_prompts import encode
@@ -71,7 +71,7 @@ def build(cfg, entry, weights, adapter, uuid, author):
                     require(max_new_tokens<=cap,"Prompt exceeds frozen context")
                     return ids
             engine=External(uuid,allow_lora=adapter is not None,model_path=weights,tokenizer_path=weights,
-                            max_turns=4,sandbox_workers=4)
+                            max_turns=4)
             if adapter:
                 engine.load_adapter(1875 if parent=="text-r15" else 1750,adapter)
     witnesses=engine.llm.collective_rpc(attest)

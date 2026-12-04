@@ -23,7 +23,8 @@ def main():
     from sandbox import DOCKER, SESSION_PROTOCOL, SessionPool, image_id
     from pool_profile import PROFILE
     caps=json.loads(subprocess.check_output([*DOCKER,"info","--format","{{json .}}"],text=True))
-    require(str(caps["CgroupVersion"])=="2" and all(caps[x] for x in ("CPUCfsQuota","MemoryLimit","PidsLimit")),
+    quota = caps.get("CpuCfsQuota", caps.get("CPUCfsQuota"))
+    require(str(caps["CgroupVersion"])=="2" and quota is True and all(caps.get(x) is True for x in ("MemoryLimit","PidsLimit")),
             "The executor needs cgroup v2 with memory, PID and CPU controls")
     pool=SessionPool() if legacy else SessionPool(PROFILE)
     try:

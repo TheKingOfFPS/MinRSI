@@ -63,4 +63,6 @@ python scripts/evaluate_external.py --model base --mode greedy --weights "$BASE"
 
 The training pool originates predominantly from Chinese K12 mathematics in NuminaMath-1.5. See [sources, checks and family construction](docs/data.md). The code, input specifications and aggregate results support method reproduction and independent plotting. Exact historical membership, training text, ordered exposure, raw responses and optimizer states are held separately. An independent reconstruction can produce different trajectories and checkpoints.
 
-**Model checkpoints:** Hugging Face release location pending. [Checkpoint identities](manifests/checkpoints.csv). **Paper:** arXiv identifier pending. [Citation metadata](CITATION.cff). **License:** author decision pending; see [licensing status](LICENSE_PENDING.md) and [third-party notices](docs/third-party.md).
+The [MinRSI-1.5B collection](https://huggingface.co/YuxiangLu/MinRSI-1.5B) contains 97 PEFT LoRA adapters across eight runs. Load the selected subfolder on the pinned Qwen2.5-Math-1.5B Base. Native and zero-shot Text share a Text adapter. Online Tool-Off and Tool-On share an Online adapter. [Checkpoint paths and hashes](manifests/checkpoints.csv) · [Loading and evaluation](docs/evaluation.md#released-adapters)
+
+**Paper:** arXiv identifier pending. [Citation metadata](CITATION.cff). **License:** author decision pending; see [licensing status](LICENSE_PENDING.md) and [third-party notices](docs/third-party.md).

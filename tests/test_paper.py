@@ -62,6 +62,53 @@ class PaperProtocol(unittest.TestCase):
             models={r["model"] for r in csv.DictReader(f)}
         self.assertEqual(models,set(json.loads((ROOT/"configs/formal96/models.json").read_bytes())))
 
+    def test_hub_adapter_bindings(self):
+        from pathlib import Path
+        from unittest.mock import patch
+        from evaluate_external import verify_adapter
+
+        models = json.loads((ROOT / "configs/formal96/models.json").read_text())
+        with (ROOT / "manifests/checkpoints.csv").open(newline="") as stream:
+            weights = {r["adapter_sha256"]: r for r in csv.DictReader(stream) if r["hub_subfolder"]}
+        self.assertEqual(len(weights), 97)
+        self.assertEqual(len({r["hub_subfolder"] for r in weights.values()}), 97)
+        directory = Path("adapter")
+        def check(model, weight, config):
+            files = {"adapter_model.safetensors": weight, "adapter_config.json": config}
+            with patch("evaluate_external.sha", side_effect=lambda path: files[path.name]):
+                return verify_adapter(model, directory)
+
+        covered = 0
+        for name, entry in models.items():
+            weight = entry.get("adapter_sha256")
+            if weight not in weights:
+                continue
+            with self.subTest(model=name):
+                row = weights[weight]
+                historical = row["adapter_config_sha256"]
+                portable = row["portable_config_sha256"]
+                self.assertEqual(entry["adapter_config_sha256"], historical)
+                self.assertEqual(check(entry, weight, historical), historical)
+                self.assertEqual(check(entry, weight, portable), portable)
+                foreign = next(r["portable_config_sha256"] for r in weights.values()
+                               if r["portable_config_sha256"] != portable)
+                with self.assertRaises(ValueError):
+                    check(entry, weight, foreign)
+                with self.assertRaises(ValueError):
+                    check(entry, "wrong-weight", portable)
+                with self.assertRaises(ValueError):
+                    verify_adapter(entry, None)
+                covered += 1
+        self.assertEqual(covered, 15)
+        self.assertIsNone(verify_adapter(models["base"], None))
+        with self.assertRaises(ValueError):
+            verify_adapter(models["base"], directory)
+        tina = models["tina"]
+        self.assertEqual(check(tina, tina["adapter_sha256"], tina["adapter_config_sha256"]),
+                         tina["adapter_config_sha256"])
+        with self.assertRaises(ValueError):
+            check(tina, tina["adapter_sha256"], portable)
+
     def test_observation_consumes_budget(self):
         from online_engine import validate_online_trace
         from rsi_common import digest

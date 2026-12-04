@@ -1,6 +1,7 @@
 cff-version: 1.2.0
 message: "Please cite the paper associated with this software. The author-approved citation and arXiv identifier will be added after submission."
 type: software
+repository-code: "https://github.com/TheKingOfFPS/MinRSI"
 title: "Minimalist Recursive Self-Improvement: Autonomous Strategy Evolution and Its Stability Limits"
 authors:
   - name: "Minimalist RSI research team"
