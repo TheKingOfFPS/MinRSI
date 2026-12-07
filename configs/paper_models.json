@@ -1,5 +1,5 @@
 {
-  "published": {},
-  "state": "pending author approval and model-card publication",
+  "repo": "YuxiangLu/MinRSI-1.5B",
+  "revision": "85432b8b92d000fcf034a6b68f583d4db8b72894",
   "integrity_registry": "manifests/checkpoints.csv"
 }

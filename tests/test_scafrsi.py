@@ -3,9 +3,7 @@ import unittest
 from pathlib import Path
 import sys
 sys.path.append(str(Path(__file__).resolve().parents[1]/"scafrsi"))
-from cycle import select_winner
-from greedy_core import protocol
-from select_data import choose, family
+from selection import choose, family, protocol, select_winner
 
 
 def records(start, count):

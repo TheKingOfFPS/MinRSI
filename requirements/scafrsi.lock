@@ -1,8 +1,0 @@
-# Recorded direct dependencies; install matching CUDA builds from an authorized wheelhouse.
-torch==2.13.0+cu126
-vllm==0.32.0
-transformers==5.19.0
-peft==0.21.2
-safetensors==0.8.0
-numpy==2.3.5
-math-verify==0.9.0

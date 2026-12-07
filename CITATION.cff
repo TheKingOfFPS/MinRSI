@@ -1,13 +1,51 @@
 cff-version: 1.2.0
-message: "Please cite the paper associated with this software. The author-approved citation and arXiv identifier will be added after submission."
+message: "If you use MinRSI, please cite the paper below."
+title: "MinRSI"
 type: software
-repository-code: "https://github.com/TheKingOfFPS/MinRSI"
-title: "Minimalist Recursive Self-Improvement: Autonomous Strategy Evolution and Its Stability Limits"
 authors:
-  - name: "Minimalist RSI research team"
-version: "0.2.0-rc.1"
-keywords:
-  - reinforcement learning
-  - mathematical reasoning
-  - tool-integrated reasoning
-  - recursive self-improvement
+  - given-names: Yuxiang
+    family-names: Lu
+    affiliation: Northeast Normal University
+  - given-names: Dongjie
+    family-names: Wang
+    affiliation: Northeast Normal University
+  - given-names: Yanjie
+    family-names: Fu
+    affiliation: University of Macau
+  - given-names: Yanyong
+    family-names: Huang
+    affiliation: Southwestern University of Finance and Economics
+  - given-names: Dong
+    family-names: Han
+    affiliation: Northeast Normal University
+  - given-names: Wei
+    family-names: Fan
+    affiliation: University of Auckland
+repository-code: "https://github.com/TheKingOfFPS/MinRSI"
+license: Apache-2.0
+preferred-citation:
+  type: article
+  title: "Minimalist Recursive Self-Improvement: Autonomous Strategy Evolution and Its Stability Limits"
+  authors:
+    - given-names: Yuxiang
+      family-names: Lu
+      affiliation: Northeast Normal University
+    - given-names: Dongjie
+      family-names: Wang
+      affiliation: Northeast Normal University
+    - given-names: Yanjie
+      family-names: Fu
+      affiliation: University of Macau
+    - given-names: Yanyong
+      family-names: Huang
+      affiliation: Southwestern University of Finance and Economics
+    - given-names: Dong
+      family-names: Han
+      affiliation: Northeast Normal University
+    - given-names: Wei
+      family-names: Fan
+      affiliation: University of Auckland
+  journal: arXiv
+  year: 2026
+  doi: "10.48550/arXiv.2612.07676"
+  url: "https://arxiv.org/abs/2612.07676"

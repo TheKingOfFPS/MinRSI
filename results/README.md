@@ -11,4 +11,6 @@ The [release record](release.json) identifies the frozen mathematical outcomes a
 
 Use the recorded denominators. Empty rates and unavailable diagnostics remain missing. The `lower` and `upper` columns describe scoring uncertainty. Across-seed columns marked `pct` or `pp` use a 0–100 scale, while single-model `lower` and `upper` are fractions. Prefix Pass@K uses questions as its denominator; Avg@32 uses draws. Conditional execution gain is measured on the naturally triggered subset. The ScafRSI native panels and the Unified endpoints have separate templates/budgets and should be plotted separately. Shared M0 and R5 observations appear in more than one longitudinal view.
 
-The [figure script](../figures/render.py) renders learning curves, the four behavior measurements, online trajectories, the complete unique-question leaderboard, the R14 seed matrix and cross-domain retention. Additional panels can be plotted directly from these tables.
+Figures 1–4 are reproduced directly from the [published paper](https://arxiv.org/abs/2612.07676) in the [figure directory](../figures/). The tables above supply the underlying aggregate measurements.
+
+The overview, complexity comparison, DeepScaleR comparison and four strategy curves are the embedded figure objects on pages 2, 7, 10 and 11 of [arXiv v1](https://arxiv.org/abs/2612.07676v1). The PNGs were rendered directly from these objects. Source PDF SHA-256: `48aa63e17bc5afda2834ad9c19c7a82d36e9b72120fd6500c24aa173e43c5d4b`.

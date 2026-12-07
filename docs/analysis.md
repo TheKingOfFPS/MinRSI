@@ -20,7 +20,6 @@ python scripts/analyze.py stability --r16 "$R16_TRACE" --r17 "$R17_TRACE" --gold
 python scripts/entropy.py --npz "$PANEL/token_entropy.npz" --trajectories "$PANEL/trajectory_entropy.jsonl.gz"
 python scripts/receipts.py "$TRAIN_RUN" --device A100 --phase training > "$TABLES/intervals.csv"
 python scripts/ledger.py "$TABLES/intervals.csv"
-python scripts/plot.py "$TABLES/curve.csv" --x generation --y accuracy --series lineage --out "$FIGS/curve.pdf"
 ```
 
 Exact entropy is Shannon entropy from the full next-token distribution at each selected action position. The T=1 primary measure is in nats. Token-weighted means pool all retained positions. The original family-equal statistic averages draw means within question, then weights questions equally. The CPU reducer also reports an equal average of question token means, a rollout-weighted mean and available token quantiles. A native Text trace has only model actions. The online evaluator feeds the observed context to the model and extracts entropy at action positions. Optimizer-batch entropy in mixed groups and sampled negative log probability have different populations and definitions. A missing exact diagnostic remains unavailable.

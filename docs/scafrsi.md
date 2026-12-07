@@ -1,11 +1,14 @@
-# ScafRSI
+# ScafRSI historical comparison
 
-Each generation draws two responses for each of 12,000 families. SELF uses a complete, score-correct response. BOUNDARY further requires exactly one correct draw. REF uses a verified original reference after two failures. MIXED uses 1,000 SELF and 1,000 failed-family REF examples at M1; later it uses 1,000 SELF, 500 REF and 500 replay examples from earlier winners. Hash ordering, family exclusion and fixed quotas are implemented in `scafrsi/select_data.py`. A shortfall makes that candidate unavailable.
+ScafRSI supplies the supervised comparison in Section 3 and Appendix A of the [paper](https://arxiv.org/abs/2612.07676). Each generation sampled two responses per family from 12,000 families. Four candidate actions each required 2,000 distinct families.
 
-Each available action fits its own fresh rank-16 adapter on the same parent, exports a merged model and is evaluated on Policy481. The highest integer correct count wins; ties follow the frozen action order. The held-out audit enters after selection. Each optimizer call normalizes by the supervised target-token count and masks prompt and padding positions. Candidate fitting, FP32 merging and frozen BF16 export are in `scafrsi/train.py`.
+| Action | Admission rule |
+| --- | --- |
+| SELF | A complete, verified correct response from the pair |
+| BOUNDARY | Exactly one correct response in the pair |
+| REF | A verified original reference after two failures |
+| MIXED | At M1, 1,000 SELF and 1,000 REF. Later, 1,000 SELF, 500 REF and 500 replay examples from prior winners. |
 
-### Inputs and run layout
+A quota shortfall makes the candidate unavailable. Each feasible action starts from the same merged BF16 parent with a fresh rank-16 adapter and optimizer, trains for 63 steps and merges its delta in FP32 before BF16 export. The candidate with the highest integer Policy481 count becomes the next parent. Ties follow the frozen action order. ShadowAudit is held out from this selection. Native evaluations use a 2,048-token completion cap. The common terminal comparison uses the 3,000-token A100 Unified Audit.
 
-Provide a dedicated study for one seed. Place the allowed question/reference bank in `inputs/train_bank.jsonl.gz` (one object per family with `question` and `reference`), ordered 12,000-ID lists in `inputs/train_1.json` through `train_22.json`, and scored references in `inputs/reference_scores.jsonl.gz`. Supply its digest as `sha256` in `reference_check.json` in the study root. Supply the protected family list in `inputs/protected_families.json` and Policy, Audit and Monitor rows in `inputs/{policy,audit,monitor}.jsonl.gz`. Each question supplies its ID, problem, reference/answer, type and family metadata to the frozen verifier and admission guard. The guard checks the frozen allowlist, permanent protection and their digest marker under `datasets/processed/clean_v02/` in the study. The first run binds the input file hashes, seed, protocol and guard marker. Keep input, output and model locations separate.
-
-Use the package versions under `packages` in [the archived configuration](../configs/scafrsi.json) and set `CUDA_VISIBLE_DEVICES` to one assigned RTX 4090 UUID. Launch [the generation loop](../scafrsi/run.py) from the command shown in the README. The portable scheduler processes independent jobs sequentially. The original search used parallel workers and historical staged continuations. With a new run this entry point evaluates the shared Base control before its first outgoing pool. The paper's stored results and costs describe the original runs. Native selection and generation use a 2,048-token answer cap; formal endpoint comparisons use the separate A100 Unified Audit protocol.
+The repository preserves the [configuration](../configs/scafrsi.json), [selection rules](../scafrsi/selection.py), [action decisions](../results/internal/scaf_action_selection.csv), [three-seed curves](../results/internal/scaf_generation_curves.csv) and [costs](../results/internal/generation_costs.csv). MinRSI starts independently from the pretrained base.

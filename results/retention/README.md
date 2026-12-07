@@ -21,8 +21,6 @@ Accuracy is reported in percent. The ± values are sample standard deviations ov
 
 The historical Base and ScafRSI-M22 measurements used RTX 4090s and appear as auxiliary rows. All reported R14 changes use the A100 Base with matching task settings. For a family-level interval, each bootstrap draw resamples the same items jointly across the three seeds (10,000 replicates). Across-seed SD describes variability among trained checkpoints.
 
-Run `python figures/render.py --out ../minimalist-rsi-figures` from the repository root to generate `retention.pdf`. It plots the paired accuracy changes and displays the three WikiText-103 perplexities per lineage separately.
-
 ## Tables
 
 | File | Contents |
