@@ -36,7 +36,13 @@ Under the same **3,000-token inference budget**, Seed 1 Text-R15 solves **10,017
 
 **3. Real feedback changes the trade-off.** Each seed’s Text-R5 checkpoint also starts an Online TIR branch with a live Python interpreter. On the external Full set at R14, three-seed Online TIR averages **71.53% with tools** and **65.27% without**. Text-R14 averages **67.40% natively** and **69.46% with zero-shot execution**. In the single-seed R16→R17 extension, tool use rises while accuracy falls in both inference modes. [R14 paired results](results/external/r14_interaction.csv) · [R17 transitions](results/internal/r17_transitions.csv) · [Non-math retention](results/retention/README.md)
 
-**4 Less, 1 More.** Less external scaffolding can still support learning. Less training compute can reach comparable accuracy. Less use of a strategy can accompany better reasoning. Less inference compute can deliver more correct answers. More training does not always yield more improvement.
+**4 Less, 1 More.**
+
+Less external scaffolding can still support learning.  
+Less training compute can reach comparable capability.  
+Less strategy utilization can accompany better reasoning.  
+Less inference compute can deliver more correct answers.  
+More training does not always yield more improvement.
 
 ## Quick start
 
